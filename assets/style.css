@@ -1,8 +1,8 @@
 :root{color-scheme:light;--ink:#24292f;--muted:#606873;--link:#215b91;--line:#e1e5e9}
 
 *{box-sizing:border-box}
-html{scroll-padding-top:24px}
-body{margin:0;background:#fff;color:var(--ink);font:15px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","Microsoft YaHei",sans-serif}
+html{scroll-padding-top:24px;background:#ffffff}
+body{margin:0;background:#ffffff;color:var(--ink);font:15px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","Microsoft YaHei",sans-serif}
 .wrap{width:min(920px,calc(100% - 48px));margin-inline:auto}
 a,.link-button{color:var(--link);text-decoration:none}
 a:hover,.link-button:hover{text-decoration:underline;text-underline-offset:3px}
@@ -76,4 +76,3 @@ h3{font-size:16px}
 main>section{padding:23px 0}
 dialog{padding:18px}
 }
-
