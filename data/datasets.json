@@ -1,0 +1,701 @@
+{
+  "schema_version": 1,
+  "release": "v1",
+  "updated": "2026-11-30",
+  "url": "https://swu-graph-lab.github.io/datasets/",
+  "datasets": [
+    {
+      "id": "lnahc-cora-cc",
+      "name": "Cora · co-citation",
+      "version": "LNAHC public release",
+      "topics": [
+        "hypergraph"
+      ],
+      "method": "LNAHC",
+      "nodes": 1434,
+      "relations": 1579,
+      "relation_type": "hyperedges",
+      "features": 1433,
+      "classes": 7,
+      "incidences": 4786,
+      "source_commit": "6b823379c25e779413a9b8029c9e86701a0cca7a",
+      "source_url": "https://github.com/swu-graph-lab/LNAHC/tree/6b823379c25e779413a9b8029c9e86701a0cca7a/dataset/cocitation/cora",
+      "dataset_path": "dataset/cocitation/cora",
+      "format": "Pickle",
+      "source_files": {
+        "features.pickle": "1149c01e63ef5d827707f0dbcae1819c737c1b9f14d388100202ccf5d7f2f149",
+        "hypergraph.pickle": "730542a95397016bd73dc38ee53e231ff400886a605616b9c6a05d39b19a379a",
+        "labels.pickle": "bc50c21cfb4cd6821748c2529314a67f47a9fbd71a3f783d256820cf24741c7a"
+      },
+      "archive": "lnahc-cora-cc-v1.zip",
+      "bytes": 61260,
+      "sha256": "616d8ed059ccdf71466108f876a8637cf3af02ba1d1566c28672390f9ea9ec40",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/lnahc-cora-cc-v1.zip",
+      "availability": "mirrored_archive",
+      "notes_zh": "LNAHC 公开预处理版本；节点、超边、特征和标签保持原样，规模由包内文件统计。",
+      "notes_en": "LNAHC processed release. Nodes, hyperedges, features and labels are unchanged; counts are measured from these files."
+    },
+    {
+      "id": "lnahc-citeseer-cc",
+      "name": "Citeseer · co-citation",
+      "version": "LNAHC public release",
+      "topics": [
+        "hypergraph"
+      ],
+      "method": "LNAHC",
+      "nodes": 1458,
+      "relations": 1079,
+      "relation_type": "hyperedges",
+      "features": 3703,
+      "classes": 6,
+      "incidences": 3453,
+      "source_commit": "6b823379c25e779413a9b8029c9e86701a0cca7a",
+      "source_url": "https://github.com/swu-graph-lab/LNAHC/tree/6b823379c25e779413a9b8029c9e86701a0cca7a/dataset/cocitation/citeseer",
+      "dataset_path": "dataset/cocitation/citeseer",
+      "format": "Pickle",
+      "source_files": {
+        "features.pickle": "772a926874f6f7010128e6ce7198be717ccfe98d0c75dad68f5ce82ddc11e28e",
+        "hypergraph.pickle": "cdc2415990773a944470974b98d4dffdf1672476448683eea6249f2de3683db3",
+        "labels.pickle": "bfc5846ccee4ab5b5313a143f84ae9492fbce8f00ef416195117c764fd5c5c2f"
+      },
+      "archive": "lnahc-citeseer-cc-v1.zip",
+      "bytes": 96584,
+      "sha256": "f4a560e0970f90f61d3bb3bcbb8a35b777be8ef8ccd74a426a2768a619ff8e60",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/lnahc-citeseer-cc-v1.zip",
+      "availability": "mirrored_archive",
+      "notes_zh": "LNAHC 公开预处理版本；节点、超边、特征和标签保持原样，规模由包内文件统计。",
+      "notes_en": "LNAHC processed release. Nodes, hyperedges, features and labels are unchanged; counts are measured from these files."
+    },
+    {
+      "id": "lnahc-pubmed-cc",
+      "name": "Pubmed · co-citation",
+      "version": "LNAHC public release",
+      "topics": [
+        "hypergraph"
+      ],
+      "method": "LNAHC",
+      "nodes": 3840,
+      "relations": 7963,
+      "relation_type": "hyperedges",
+      "features": 500,
+      "classes": 3,
+      "incidences": 34629,
+      "source_commit": "6b823379c25e779413a9b8029c9e86701a0cca7a",
+      "source_url": "https://github.com/swu-graph-lab/LNAHC/tree/6b823379c25e779413a9b8029c9e86701a0cca7a/dataset/cocitation/pubmed",
+      "dataset_path": "dataset/cocitation/pubmed",
+      "format": "Pickle",
+      "source_files": {
+        "features.pickle": "943fa94f0e759488bc7b2d7042e6315bc1716f22e4bbe7c0759defb62a369159",
+        "hypergraph.pickle": "16fce8c32f707dc3d330f7e1aaed804e64ab37bf631fdfafe647b7f3f8e2871e",
+        "labels.pickle": "357564b927162dd3d3caf334afe3ea4192da3c7a9ed5448429c3373c1cac827c"
+      },
+      "archive": "lnahc-pubmed-cc-v1.zip",
+      "bytes": 976426,
+      "sha256": "c3db03c87a9e7c5986e36d6a86ac5599b77ddabf1a0f25a984ae9a5c16cb6526",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/lnahc-pubmed-cc-v1.zip",
+      "availability": "mirrored_archive",
+      "notes_zh": "LNAHC 公开预处理版本；节点、超边、特征和标签保持原样，规模由包内文件统计。",
+      "notes_en": "LNAHC processed release. Nodes, hyperedges, features and labels are unchanged; counts are measured from these files."
+    },
+    {
+      "id": "lnahc-20news",
+      "name": "20News",
+      "version": "LNAHC public release",
+      "topics": [
+        "hypergraph"
+      ],
+      "method": "LNAHC",
+      "nodes": 16242,
+      "relations": 100,
+      "relation_type": "hyperedges",
+      "features": 100,
+      "classes": 4,
+      "incidences": 65451,
+      "source_commit": "6b823379c25e779413a9b8029c9e86701a0cca7a",
+      "source_url": "https://github.com/swu-graph-lab/LNAHC/tree/6b823379c25e779413a9b8029c9e86701a0cca7a/dataset/20newsW100",
+      "dataset_path": "dataset/20newsW100",
+      "format": "Pickle",
+      "source_files": {
+        "features.pickle": "69b9cd748863799a4439ddf26872cef371b0f6747046c84e2d66d211f40280de",
+        "hypergraph.pickle": "513b05f25860207c78348af5ed99c1b18d6b57e423f06d9d5358758042810913",
+        "labels.pickle": "ac8fe595aabafc0b434b3669fff8dcf2ab814b25619b49f190e3e701c5d4ae5e"
+      },
+      "archive": "lnahc-20news-v1.zip",
+      "bytes": 300497,
+      "sha256": "1095b5ebffea8388bc4474bc16f5dcee894754915775a62aa5daaa5bb1b47c8e",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/lnahc-20news-v1.zip",
+      "availability": "mirrored_archive",
+      "notes_zh": "LNAHC 公开预处理版本；节点、超边、特征和标签保持原样，规模由包内文件统计。此版本包含 4 类标签，不能与完整 20 类版本混用。",
+      "notes_en": "LNAHC processed release. Nodes, hyperedges, features and labels are unchanged; counts are measured from these files. This version has 4 label classes, rather than the full 20-class variant."
+    },
+    {
+      "id": "lnahc-mushroom",
+      "name": "Mushroom",
+      "version": "LNAHC public release",
+      "topics": [
+        "hypergraph"
+      ],
+      "method": "LNAHC",
+      "nodes": 8124,
+      "relations": 298,
+      "relation_type": "hyperedges",
+      "features": 22,
+      "classes": 2,
+      "incidences": 40620,
+      "source_commit": "6b823379c25e779413a9b8029c9e86701a0cca7a",
+      "source_url": "https://github.com/swu-graph-lab/LNAHC/tree/6b823379c25e779413a9b8029c9e86701a0cca7a/dataset/Mushroom",
+      "dataset_path": "dataset/Mushroom",
+      "format": "Pickle",
+      "source_files": {
+        "features.pickle": "3e3b9580f72dca80b1cd4a967396510939d3445a120387b1f12fa9474f64a8c7",
+        "hypergraph.pickle": "ed49595acddee23b946f92686ecca7e84643eb3672be67a26f1a3e18935560ee",
+        "labels.pickle": "9a6457f72a540aa6cbfe73d3f94630a8e1bfc5a61748719aac5a20b8324a3ac3"
+      },
+      "archive": "lnahc-mushroom-v1.zip",
+      "bytes": 150294,
+      "sha256": "8fd74de9529eb3c60271b8f4b839b24f90ed7d22e04cd67fa3f2d6a01f807c6a",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/lnahc-mushroom-v1.zip",
+      "availability": "mirrored_archive",
+      "notes_zh": "LNAHC 公开预处理版本；节点、超边、特征和标签保持原样，规模由包内文件统计。",
+      "notes_en": "LNAHC processed release. Nodes, hyperedges, features and labels are unchanged; counts are measured from these files."
+    },
+    {
+      "id": "lnahc-ntu2012",
+      "name": "NTU2012",
+      "version": "LNAHC public release",
+      "topics": [
+        "hypergraph"
+      ],
+      "method": "LNAHC",
+      "nodes": 2012,
+      "relations": 2012,
+      "relation_type": "hyperedges",
+      "features": 100,
+      "classes": 67,
+      "incidences": 10060,
+      "source_commit": "6b823379c25e779413a9b8029c9e86701a0cca7a",
+      "source_url": "https://github.com/swu-graph-lab/LNAHC/tree/6b823379c25e779413a9b8029c9e86701a0cca7a/dataset/NTU2012",
+      "dataset_path": "dataset/NTU2012",
+      "format": "Pickle",
+      "source_files": {
+        "features.pickle": "97ee75cfec53916ceef5e8e5f2b97f4f44c7773439a62a4e09f74ee1e8ed4d69",
+        "hypergraph.pickle": "27bae6d227109c72abe5536e32a94b0f1d6fa9a0a0bc56713ee5b2deb740b1b5",
+        "labels.pickle": "ffc694d4362552ddefa4d0e1bd3cf7f27efc07c4cbca8d8a7589e2c7c66d26d8"
+      },
+      "archive": "lnahc-ntu2012-v1.zip",
+      "bytes": 743119,
+      "sha256": "6703422e7947ad169a843577f94543ef62188762551de12dc96200078c697f34",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/lnahc-ntu2012-v1.zip",
+      "availability": "mirrored_archive",
+      "notes_zh": "LNAHC 公开预处理版本；节点、超边、特征和标签保持原样，规模由包内文件统计。",
+      "notes_en": "LNAHC processed release. Nodes, hyperedges, features and labels are unchanged; counts are measured from these files."
+    },
+    {
+      "id": "lnahc-modelnet40",
+      "name": "ModelNet40",
+      "version": "LNAHC public release",
+      "topics": [
+        "hypergraph"
+      ],
+      "method": "LNAHC",
+      "nodes": 12311,
+      "relations": 12311,
+      "relation_type": "hyperedges",
+      "features": 100,
+      "classes": 40,
+      "incidences": 61555,
+      "source_commit": "6b823379c25e779413a9b8029c9e86701a0cca7a",
+      "source_url": "https://github.com/swu-graph-lab/LNAHC/tree/6b823379c25e779413a9b8029c9e86701a0cca7a/dataset/ModelNet40",
+      "dataset_path": "dataset/ModelNet40",
+      "format": "Pickle",
+      "source_files": {
+        "features.pickle": "6e79b71a13bdeae5ca9ecb3b7749564c423cc834a85b021682fed7c30aa92a20",
+        "hypergraph.pickle": "1b179e87915b1dd77edf618cb49016508dbf13ab46848a9b46894c31a42cf232",
+        "labels.pickle": "ebdc7563f4f11cf212e0bf8993a6c950be44604156e532dd7d053a6f6ef7c6ee"
+      },
+      "archive": "lnahc-modelnet40-v1.zip",
+      "bytes": 4556529,
+      "sha256": "c9eac5aac40f2d1d402c359c12186e0f0b9cc5b5c6d40d217a19ab6699eb86bd",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/lnahc-modelnet40-v1.zip",
+      "availability": "mirrored_archive",
+      "notes_zh": "LNAHC 公开预处理版本；节点、超边、特征和标签保持原样，规模由包内文件统计。",
+      "notes_en": "LNAHC processed release. Nodes, hyperedges, features and labels are unchanged; counts are measured from these files."
+    },
+    {
+      "id": "ahpp-citeseer",
+      "name": "CiteSeer",
+      "version": "AHPP / v1",
+      "topics": [
+        "bipartite"
+      ],
+      "method": "AHPP",
+      "nodes_u": 1237,
+      "nodes_v": 742,
+      "relations": 1665,
+      "features": 3703,
+      "source_url": "https://github.com/swu-graph-lab/AHPP/tree/06213c7a3037522fb336e74b290ca30b9fd9a27a/data/CiteSeer",
+      "source_commit": "06213c7a3037522fb336e74b290ca30b9fd9a27a",
+      "archive": "ahpp-citeseer-v1.zip",
+      "bytes": 127100,
+      "sha256": "6ff19239cf3dd8b4b467261d1a1563c622d4c2992d65c06db78d92f6accc2c54",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/ahpp-citeseer-v1.zip",
+      "availability": "mirrored_archive",
+      "notes_zh": "AHPP 的属性二部图版本；U、V 为两组节点。包内含边、U 侧属性与标签，以及统计文件。",
+      "notes_en": "AHPP attributed bipartite version. U and V are separate node sets; includes edges, U-side attributes and labels, and statistics.",
+      "format": "TXT"
+    },
+    {
+      "id": "ahpp-flickr",
+      "name": "Flickr",
+      "version": "AHPP / v1",
+      "topics": [
+        "bipartite"
+      ],
+      "method": "AHPP",
+      "nodes_u": 3785,
+      "nodes_v": 3295,
+      "relations": 93082,
+      "features": 12047,
+      "source_url": "https://github.com/swu-graph-lab/AHPP/tree/06213c7a3037522fb336e74b290ca30b9fd9a27a/data/Flickr",
+      "source_commit": "06213c7a3037522fb336e74b290ca30b9fd9a27a",
+      "archive": "ahpp-flickr-v1.zip",
+      "bytes": 476334,
+      "sha256": "5694039fa068be2f625c79526b3d73b5acddb5d8f0ef62c233648c600cf77e45",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/ahpp-flickr-v1.zip",
+      "availability": "mirrored_archive",
+      "notes_zh": "AHPP 的属性二部图版本；U、V 为两组节点。包内含边、U 侧属性与标签，以及统计文件。",
+      "notes_en": "AHPP attributed bipartite version. U and V are separate node sets; includes edges, U-side attributes and labels, and statistics.",
+      "format": "TXT"
+    },
+    {
+      "id": "ncsac-amazon",
+      "name": "Amazon",
+      "version": "NCSAC / v1",
+      "method": "NCSAC",
+      "topics": [
+        "attributed"
+      ],
+      "nodes": 13178,
+      "relations": 33767,
+      "edge_rows": 33767,
+      "features": null,
+      "communities": 4517,
+      "dataset_path": "Datasets/amazon",
+      "source_url": "https://github.com/swu-graph-lab/NCSAC/tree/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/amazon",
+      "source_commit": "a58adde9e6e2b1dd69ad9977f41caa15e80d5da5",
+      "files": [
+        {
+          "path": "Datasets/amazon/amazon.cmty.txt",
+          "bytes": 217139,
+          "sha256": "ceac0746aa85db194dda3730fd158daf818884dd597b8864f014d9e21d8407d9",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/amazon/amazon.cmty.txt"
+        },
+        {
+          "path": "Datasets/amazon/amazon.ungraph.txt",
+          "bytes": 348252,
+          "sha256": "0fcdc9b65cfb25c0d594fcf390b3c9c7991f5c1bb209ec182b72e5637fe2c598",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/amazon/amazon.ungraph.txt"
+        }
+      ],
+      "notes_zh": "社区搜索预处理版本；关系数统计为去重后的无向边。 包内仅含图结构和社区标签，无原始节点特征；NCSAC 加载器依据社区标签及随机噪声生成合成属性。",
+      "notes_en": "Processed community-search version; relations count unique undirected edges. Includes graph structure and community labels, without original node features; the NCSAC loader generates synthetic attributes from community labels and random noise.",
+      "archive": "ncsac-amazon-v1.zip",
+      "bytes": 192981,
+      "sha256": "e869ab54f0e1e013f66a6bd3a5f97d65dc89c8d3eb0cf9c66b8f0aaed780ab54",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/ncsac-amazon-v1.zip",
+      "availability": "mirrored_archive",
+      "format": "TXT"
+    },
+    {
+      "id": "ncsac-cocs",
+      "name": "CoCS",
+      "version": "NCSAC / v1",
+      "method": "NCSAC",
+      "topics": [
+        "attributed"
+      ],
+      "nodes": 18333,
+      "relations": 81894,
+      "edge_rows": 163788,
+      "features": 6806,
+      "communities": 15,
+      "dataset_path": "Datasets/cocs",
+      "source_url": "https://github.com/swu-graph-lab/NCSAC/tree/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/cocs",
+      "source_commit": "a58adde9e6e2b1dd69ad9977f41caa15e80d5da5",
+      "files": [
+        {
+          "path": "Datasets/cocs/cocs.cmty.txt",
+          "bytes": 98888,
+          "sha256": "7456c862ae25b3adb1cae815acb836c1946da552dcd2e48ecdaf46d51e5e70cb",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/cocs/cocs.cmty.txt"
+        },
+        {
+          "path": "Datasets/cocs/cocs.nodefeat.txt",
+          "bytes": 5388398,
+          "sha256": "8d4cf98b3cc06dd3c54a3cdb9020c4831c4d296fccb125fb49843adb129e824a",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/cocs/cocs.nodefeat.txt"
+        },
+        {
+          "path": "Datasets/cocs/cocs.ungraph.txt",
+          "bytes": 1832996,
+          "sha256": "d09fd089ca6de778b60938a7d1bdb0ead45892b91afa4c1788b144bb24025257",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/cocs/cocs.ungraph.txt"
+        }
+      ],
+      "notes_zh": "社区搜索预处理版本；关系数统计为去重后的无向边。 特征维数按原始索引加载后的矩阵宽度统计，包含未使用的索引列。 原始边文件同时存储两个方向，保留不变。",
+      "notes_en": "Processed community-search version; relations count unique undirected edges. Feature dimensions follow the matrix width produced by the original indexed loader, including unused index columns. Both edge directions are stored in the original file and preserved unchanged.",
+      "archive": "ncsac-cocs-v1.zip",
+      "bytes": 2316647,
+      "sha256": "308b5f86e5a80db21065c3a7e31ca2471c1f598039a9dad5a0d4260cfa31cc53",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/ncsac-cocs-v1.zip",
+      "availability": "mirrored_archive",
+      "format": "TXT"
+    },
+    {
+      "id": "ncsac-cora",
+      "name": "Cora",
+      "version": "NCSAC / v1",
+      "method": "NCSAC",
+      "topics": [
+        "attributed"
+      ],
+      "nodes": 2708,
+      "relations": 5278,
+      "edge_rows": 10556,
+      "features": 1434,
+      "communities": 7,
+      "dataset_path": "Datasets/cora",
+      "source_url": "https://github.com/swu-graph-lab/NCSAC/tree/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/cora",
+      "source_commit": "a58adde9e6e2b1dd69ad9977f41caa15e80d5da5",
+      "files": [
+        {
+          "path": "Datasets/cora/cora.cmty.txt",
+          "bytes": 12430,
+          "sha256": "d5f7f7a1d8add69fa596cbfb3b66b711cd648ab577da78320219a8e346304c15",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/cora/cora.cmty.txt"
+        },
+        {
+          "path": "Datasets/cora/cora.nodefeat.txt",
+          "bytes": 225158,
+          "sha256": "8e79863577890fb5c76ce9b5374ba210de125bd009d47e8e082045a3e5987677",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/cora/cora.nodefeat.txt"
+        },
+        {
+          "path": "Datasets/cora/cora.ungraph.txt",
+          "bytes": 96872,
+          "sha256": "ee3c73a6e4bc884d714e7e7b1dd4faa487a1842f7fef987a724203c5cc169097",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/cora/cora.ungraph.txt"
+        }
+      ],
+      "notes_zh": "社区搜索预处理版本；关系数统计为去重后的无向边。 特征维数按原始索引加载后的矩阵宽度统计，包含未使用的索引列。 原始边文件同时存储两个方向，保留不变。",
+      "notes_en": "Processed community-search version; relations count unique undirected edges. Feature dimensions follow the matrix width produced by the original indexed loader, including unused index columns. Both edge directions are stored in the original file and preserved unchanged.",
+      "archive": "ncsac-cora-v1.zip",
+      "bytes": 121695,
+      "sha256": "a2ef8e73de90b3c421ee0bda69bc289b620fe3b6a2e7856e73d0a685bb364144",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/ncsac-cora-v1.zip",
+      "availability": "mirrored_archive",
+      "format": "TXT"
+    },
+    {
+      "id": "ncsac-facebook",
+      "name": "Facebook",
+      "version": "NCSAC / v1",
+      "method": "NCSAC",
+      "topics": [
+        "attributed"
+      ],
+      "nodes": 3622,
+      "relations": 72964,
+      "edge_rows": 72964,
+      "features": 317,
+      "communities": 130,
+      "dataset_path": "Datasets/facebook",
+      "source_url": "https://github.com/swu-graph-lab/NCSAC/tree/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/facebook",
+      "source_commit": "a58adde9e6e2b1dd69ad9977f41caa15e80d5da5",
+      "files": [
+        {
+          "path": "Datasets/facebook/facebook.cmty.txt",
+          "bytes": 9755,
+          "sha256": "44d8f9580f693f349f755a0d19cccabe7c7a3be49791b8dcf2562a5ca7dac223",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/facebook/facebook.cmty.txt"
+        },
+        {
+          "path": "Datasets/facebook/facebook.nodefeat.txt",
+          "bytes": 131650,
+          "sha256": "52d1d033d0fc9e15699d19e2af82f76dd0c253bb1818acdd0af9610adfc80e65",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/facebook/facebook.nodefeat.txt"
+        },
+        {
+          "path": "Datasets/facebook/facebook.ungraph.txt",
+          "bytes": 692576,
+          "sha256": "9b66cc52f25b81382fc8365b7d1fd3cc944eaa5a325693ba1a5655d5905504b3",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/facebook/facebook.ungraph.txt"
+        }
+      ],
+      "notes_zh": "社区搜索预处理版本；关系数统计为去重后的无向边。",
+      "notes_en": "Processed community-search version; relations count unique undirected edges.",
+      "archive": "ncsac-facebook-v1.zip",
+      "bytes": 330048,
+      "sha256": "99ae7dd4c1b4a6350390fb8e0dc2a709b99ad6af5858add51a204c4767528f15",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/ncsac-facebook-v1.zip",
+      "availability": "mirrored_archive",
+      "format": "TXT"
+    },
+    {
+      "id": "ncsac-twitter",
+      "name": "Twitter",
+      "version": "NCSAC / v1",
+      "method": "NCSAC",
+      "topics": [
+        "attributed"
+      ],
+      "nodes": 87760,
+      "relations": 1293985,
+      "edge_rows": 1293985,
+      "features": 27201,
+      "communities": 2838,
+      "dataset_path": "Datasets/twitter",
+      "source_url": "https://github.com/swu-graph-lab/NCSAC/tree/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/twitter",
+      "source_commit": "a58adde9e6e2b1dd69ad9977f41caa15e80d5da5",
+      "files": [
+        {
+          "path": "Datasets/twitter/twitter.cmty.txt",
+          "bytes": 181554,
+          "sha256": "03edab6115275ee1a3ae725eb50bfe3e9d9863b31c76aca2103961f1c58079e8",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/twitter/twitter.cmty.txt"
+        },
+        {
+          "path": "Datasets/twitter/twitter.nodefeat.txt",
+          "bytes": 6898561,
+          "sha256": "ec0ee8a27653e525832a300f8d71113042a05ec434e02b4bde99047187eda760",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/twitter/twitter.nodefeat.txt"
+        },
+        {
+          "path": "Datasets/twitter/twitter.ungraph.txt",
+          "bytes": 15221754,
+          "sha256": "305de7086950b0346b8a364610b306e98ae370a21ceb30ccfc7b1c71dcf188ff",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/twitter/twitter.ungraph.txt"
+        }
+      ],
+      "notes_zh": "社区搜索预处理版本；关系数统计为去重后的无向边。",
+      "notes_en": "Processed community-search version; relations count unique undirected edges.",
+      "archive": "ncsac-twitter-v1.zip",
+      "bytes": 9479819,
+      "sha256": "56876297b4ba2d314edb5632c8846fb293636dfc49d7027feaa8ab62a7903847",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/ncsac-twitter-v1.zip",
+      "availability": "mirrored_archive",
+      "format": "TXT"
+    },
+    {
+      "id": "ncsac-youtube",
+      "name": "YouTube",
+      "version": "NCSAC / v1",
+      "method": "NCSAC",
+      "topics": [
+        "attributed"
+      ],
+      "nodes": 216544,
+      "relations": 1393206,
+      "edge_rows": 1393206,
+      "features": null,
+      "communities": 2865,
+      "dataset_path": "Datasets/youtube",
+      "source_url": "https://github.com/swu-graph-lab/NCSAC/tree/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/youtube",
+      "source_commit": "a58adde9e6e2b1dd69ad9977f41caa15e80d5da5",
+      "files": [
+        {
+          "path": "Datasets/youtube/youtube.cmty.txt",
+          "bytes": 138463,
+          "sha256": "f7bc9b66c93d54c48dde3aa452d2a66a121f03660c5202379956f12980bb934b",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/youtube/youtube.cmty.txt"
+        },
+        {
+          "path": "Datasets/youtube/youtube.ungraph.txt",
+          "bytes": 16481320,
+          "sha256": "75fc99b70575b1eabf5774f7fdf3d52c049e273bbd6bfbd1526797a68d8e94d1",
+          "url": "https://raw.githubusercontent.com/swu-graph-lab/NCSAC/a58adde9e6e2b1dd69ad9977f41caa15e80d5da5/Datasets/youtube/youtube.ungraph.txt"
+        }
+      ],
+      "notes_zh": "社区搜索预处理版本；关系数统计为去重后的无向边。 包内仅含图结构和社区标签，无原始节点特征；NCSAC 加载器依据社区标签及随机噪声生成合成属性。",
+      "notes_en": "Processed community-search version; relations count unique undirected edges. Includes graph structure and community labels, without original node features; the NCSAC loader generates synthetic attributes from community labels and random noise.",
+      "archive": "ncsac-youtube-v1.zip",
+      "bytes": 4780223,
+      "sha256": "b279cbd875c57402aa12e806deb0b55cdf581432ef0b6ce198290072636402d9",
+      "download_url": "https://github.com/swu-graph-lab/datasets/releases/download/v1/ncsac-youtube-v1.zip",
+      "availability": "mirrored_archive",
+      "format": "TXT"
+    },
+    {
+      "id": "hyperbert-cora-co",
+      "name": "Cora-CO",
+      "method": "HyperBERT",
+      "topics": [
+        "hypergraph",
+        "text-graph"
+      ],
+      "version": "HyperBERT public release",
+      "nodes": 2341,
+      "relations": 2219,
+      "classes": 7,
+      "relation_type": "hyperedges",
+      "format": "PyG / Pickle",
+      "availability": "upstream_file",
+      "source_url": "https://github.com/AdrianBZG/HyperBERT/tree/0d7907ecba79b140981eb9410b6a2809f3c94162/data/hyperbert/cora_co",
+      "source_commit": "0d7907ecba79b140981eb9410b6a2809f3c94162",
+      "download_url": "https://raw.githubusercontent.com/AdrianBZG/HyperBERT/0d7907ecba79b140981eb9410b6a2809f3c94162/data/hyperbert/cora_co/cora_co_pyg.pkl",
+      "bytes": 9768660,
+      "sha256": "89d4cba1ffe145b97fdcfa0370f3d6bc25514291cf45d8a38d3a8b5309683c00",
+      "notes_zh": "HyperBERT 公开文件的实测规模；含文本与超图关联。该上游版本不代表 LATCH 的最终预处理输入。",
+      "notes_en": "Measured from the public HyperBERT file, with text and hypergraph incidence. This upstream version is not the final LATCH preprocessing release."
+    },
+    {
+      "id": "hyperbert-dblp-a",
+      "name": "DBLP-A",
+      "method": "HyperBERT",
+      "topics": [
+        "hypergraph",
+        "text-graph"
+      ],
+      "version": "HyperBERT public release",
+      "nodes": 2591,
+      "relations": 2463,
+      "classes": 6,
+      "relation_type": "hyperedges",
+      "format": "PyG / Pickle",
+      "availability": "upstream_file",
+      "source_url": "https://github.com/AdrianBZG/HyperBERT/tree/0d7907ecba79b140981eb9410b6a2809f3c94162/data/hyperbert/dblp_a",
+      "source_commit": "0d7907ecba79b140981eb9410b6a2809f3c94162",
+      "download_url": "https://raw.githubusercontent.com/AdrianBZG/HyperBERT/0d7907ecba79b140981eb9410b6a2809f3c94162/data/hyperbert/dblp_a/dblp_a_pyg.pkl",
+      "bytes": 10906133,
+      "sha256": "ee54f8649b2cec726cbab1d327e8025223fd66a765380c0416d3009345d587c8",
+      "notes_zh": "HyperBERT 公开文件的实测规模；含文本与超图关联。该上游版本不代表 LATCH 的最终预处理输入。",
+      "notes_en": "Measured from the public HyperBERT file, with text and hypergraph incidence. This upstream version is not the final LATCH preprocessing release."
+    },
+    {
+      "id": "hyperbert-imdb",
+      "name": "IMDB",
+      "method": "HyperBERT",
+      "topics": [
+        "hypergraph",
+        "text-graph"
+      ],
+      "version": "HyperBERT public release",
+      "nodes": 3939,
+      "relations": 839,
+      "classes": 3,
+      "relation_type": "hyperedges",
+      "format": "PyG / Pickle",
+      "availability": "upstream_file",
+      "source_url": "https://github.com/AdrianBZG/HyperBERT/tree/0d7907ecba79b140981eb9410b6a2809f3c94162/data/hyperbert/imdb",
+      "source_commit": "0d7907ecba79b140981eb9410b6a2809f3c94162",
+      "download_url": "https://raw.githubusercontent.com/AdrianBZG/HyperBERT/0d7907ecba79b140981eb9410b6a2809f3c94162/data/hyperbert/imdb/imdb_pyg.pkl",
+      "bytes": 13701927,
+      "sha256": "7a673e46afa7c03db9594c76132586199eed7219516702f21abcd1ffd1d45262",
+      "notes_zh": "HyperBERT 公开文件的实测规模；含文本与超图关联。该上游版本不代表 LATCH 的最终预处理输入。此文件有 839 条超边，与 2,015 条超边的另一版本不同。",
+      "notes_en": "Measured from the public HyperBERT file, with text and hypergraph incidence. This upstream version is not the final LATCH preprocessing release. This file has 839 hyperedges and differs from the 2,015-hyperedge variant."
+    },
+    {
+      "id": "hyperbert-pubmed",
+      "name": "Pubmed",
+      "method": "HyperBERT",
+      "topics": [
+        "hypergraph",
+        "text-graph"
+      ],
+      "version": "HyperBERT public release",
+      "nodes": 19716,
+      "relations": 13011,
+      "classes": 3,
+      "relation_type": "hyperedges",
+      "format": "PyG / Pickle",
+      "availability": "upstream_file",
+      "source_url": "https://github.com/AdrianBZG/HyperBERT/tree/0d7907ecba79b140981eb9410b6a2809f3c94162/data/hyperbert/pubmed",
+      "source_commit": "0d7907ecba79b140981eb9410b6a2809f3c94162",
+      "download_url": "https://raw.githubusercontent.com/AdrianBZG/HyperBERT/0d7907ecba79b140981eb9410b6a2809f3c94162/data/hyperbert/pubmed/pubmed_pyg.pkl",
+      "bytes": 95792951,
+      "sha256": "98169ae63dfb5e6da3ed8350e08f976ee11e09cc37f1215aeb4a978976584bff",
+      "notes_zh": "HyperBERT 公开文件的实测规模；含文本与超图关联。该上游版本不代表 LATCH 的最终预处理输入。",
+      "notes_en": "Measured from the public HyperBERT file, with text and hypergraph incidence. This upstream version is not the final LATCH preprocessing release."
+    },
+    {
+      "id": "codit-cora",
+      "name": "Cora",
+      "method": "CoDiT",
+      "topics": [
+        "attributed"
+      ],
+      "version": "DGL CoraGraphDataset",
+      "format": "DGL / OGB",
+      "availability": "automatic_download",
+      "source_url": "https://www.dgl.ai/dgl_docs/generated/dgl.data.CoraGraphDataset.html",
+      "source_commit": "a2c492cb52fab72b2faf6e277655813173c33234",
+      "loader_url": "https://github.com/swu-graph-lab/CoDiT/blob/a2c492cb52fab72b2faf6e277655813173c33234/datasetLoader.py",
+      "notes_zh": "通过 CoDiT 加载器从 DGL/OGB 获取数据，并应用该方法的图预处理；不是本站压缩包。",
+      "notes_en": "DGL dataset; code adds self-loops and normalizes features. Loader-provided standard split Retrieved through the code loader, not a mirrored archive."
+    },
+    {
+      "id": "codit-citeseer",
+      "name": "Citeseer",
+      "method": "CoDiT",
+      "topics": [
+        "attributed"
+      ],
+      "version": "DGL CiteseerGraphDataset",
+      "format": "DGL / OGB",
+      "availability": "automatic_download",
+      "source_url": "https://www.dgl.ai/dgl_docs/generated/dgl.data.CiteseerGraphDataset.html",
+      "source_commit": "a2c492cb52fab72b2faf6e277655813173c33234",
+      "loader_url": "https://github.com/swu-graph-lab/CoDiT/blob/a2c492cb52fab72b2faf6e277655813173c33234/datasetLoader.py",
+      "notes_zh": "通过 CoDiT 加载器从 DGL/OGB 获取数据，并应用该方法的图预处理；不是本站压缩包。",
+      "notes_en": "DGL dataset; code adds self-loops and normalizes features. Loader-provided standard split Retrieved through the code loader, not a mirrored archive."
+    },
+    {
+      "id": "codit-pubmed",
+      "name": "Pubmed",
+      "method": "CoDiT",
+      "topics": [
+        "attributed"
+      ],
+      "version": "DGL PubmedGraphDataset",
+      "format": "DGL / OGB",
+      "availability": "automatic_download",
+      "source_url": "https://www.dgl.ai/dgl_docs/generated/dgl.data.PubmedGraphDataset.html",
+      "source_commit": "a2c492cb52fab72b2faf6e277655813173c33234",
+      "loader_url": "https://github.com/swu-graph-lab/CoDiT/blob/a2c492cb52fab72b2faf6e277655813173c33234/datasetLoader.py",
+      "notes_zh": "通过 CoDiT 加载器从 DGL/OGB 获取数据，并应用该方法的图预处理；不是本站压缩包。",
+      "notes_en": "DGL dataset; code adds self-loops and normalizes features. Loader-provided standard split Retrieved through the code loader, not a mirrored archive."
+    },
+    {
+      "id": "codit-coauthor-cs",
+      "name": "Coauthor-CS",
+      "method": "CoDiT",
+      "topics": [
+        "attributed"
+      ],
+      "version": "DGL CoauthorCSDataset",
+      "format": "DGL / OGB",
+      "availability": "automatic_download",
+      "source_url": "https://www.dgl.ai/dgl_docs/generated/dgl.data.CoauthorCSDataset.html",
+      "source_commit": "a2c492cb52fab72b2faf6e277655813173c33234",
+      "loader_url": "https://github.com/swu-graph-lab/CoDiT/blob/a2c492cb52fab72b2faf6e277655813173c33234/codit_Coauthor_CS.py",
+      "notes_zh": "通过 CoDiT 加载器从 DGL/OGB 获取数据，并应用该方法的图预处理；不是本站压缩包。",
+      "notes_en": "DGL dataset; code adds self-loops and normalizes features. 10 pre-generated class-balanced splits: 20 train + 30 validation nodes per class; remainder test. Retrieved through the code loader, not a mirrored archive."
+    },
+    {
+      "id": "codit-ogbn-arxiv",
+      "name": "ogbn-arxiv",
+      "method": "CoDiT",
+      "topics": [
+        "attributed"
+      ],
+      "version": "OGB DglNodePropPredDataset",
+      "format": "DGL / OGB",
+      "availability": "automatic_download",
+      "source_url": "https://ogb.stanford.edu/docs/nodeprop/#ogbn-arxiv",
+      "source_commit": "a2c492cb52fab72b2faf6e277655813173c33234",
+      "loader_url": "https://github.com/swu-graph-lab/CoDiT/blob/a2c492cb52fab72b2faf6e277655813173c33234/codit_ogbn_arxiv.py",
+      "notes_zh": "通过 CoDiT 加载器从 DGL/OGB 获取数据，并应用该方法的图预处理；不是本站压缩包。",
+      "notes_en": "Official OGB temporal split; code makes the graph bidirected and replaces self-loops. Loader-provided standard split Retrieved through the code loader, not a mirrored archive."
+    }
+  ]
+}

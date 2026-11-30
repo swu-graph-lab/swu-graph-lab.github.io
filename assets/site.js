@@ -5,6 +5,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const filterButtons = [...document.querySelectorAll('[data-filter]')];
   const publications = [...document.querySelectorAll('[data-paper]')];
   const years = [...document.querySelectorAll('.publication-year')];
+  const motionAllowed = () => !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const animateChange = element => {
+    if (element && motionAllowed() && typeof element.animate === 'function') {
+      element.animate([{ opacity: .65, transform: 'translateY(3px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 180, easing: 'ease-out' });
+    }
+  };
   const updatePublications = () => {
     if (!filterButtons.length) return;
     let count = 0;
@@ -25,6 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
     filterButtons.forEach(button => button.addEventListener('click', () => {
       selectedTopic = button.dataset.filter;
       updatePublications();
+      animateChange(document.querySelector('#publication-results'));
     }));
   }
   const query = new URL(location.href).searchParams.get('lang');
@@ -42,7 +49,8 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('[data-language]').forEach(button => {
       button.setAttribute('aria-pressed', String(button.dataset.language === next));
     });
-    document.querySelector('#copy-status').textContent = '';
+    const copyStatus = document.querySelector('#copy-status');
+    if (copyStatus) copyStatus.textContent = '';
     document.querySelectorAll('a[href]').forEach(link => {
       const target = new URL(link.getAttribute('href'), location.href);
       if (target.origin === location.origin && ['/', '/projects/lnahc/', '/datasets/'].includes(target.pathname)) {
@@ -52,6 +60,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     try { localStorage.setItem('swu-language', next); } catch (_) {}
     updatePublications();
+    document.dispatchEvent(new CustomEvent('languagechange', { detail: { language: next } }));
   };
   document.querySelectorAll('[data-language]').forEach(button => {
     button.addEventListener('click', () => {
@@ -63,6 +72,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
   translate(language);
+  const header = document.querySelector('.site-header');
+  const updateHeader = () => header?.classList.toggle('is-scrolled', window.scrollY > 12);
+  window.addEventListener('scroll', updateHeader, { passive: true });
+  updateHeader();
   const dialog = document.querySelector('#citation-dialog');
   const citation = document.querySelector('#citation-text');
   let bibtex = '';

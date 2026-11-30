@@ -19,7 +19,9 @@ Open http://localhost:8766/. GitHub Pages publishes the repository root on `main
 ## Content
 
 - `index.html`: group introduction, compact code table, a separate Clustering Research reading module and chronological publications.
-- `datasets/index.html`: dataset section, reserved for future descriptions and download links.
+- `datasets/index.html`: bilingual dataset tables with search, topic filters, version notes and downloads.
+- `assets/datasets.css` and `assets/datasets.js`: dataset layout and progressive enhancement; all tables remain available without JavaScript.
+- `data/datasets.json` and `data/SHA256SUMS`: dataset versions, fixed source commits, download modes and archive checksums. Keep these synchronized with [the data repository](https://github.com/swu-graph-lab/datasets).
 - `projects/lnahc/index.html`: LNAHC setup and citation.
 - `assets/lwt-components.css`: template citation and table components.
 - `assets/style.css`: white academic theme and responsive layout.
@@ -57,3 +59,11 @@ Organization repositories are forks of the authors' public repositories and pres
 LATCH is listed with its basic publication record and the previously displayed framework thumbnail. Its [public repository](https://github.com/swu-graph-lab/LATCH) contains only a release notice. The paper PDF, implementation, checkpoints and datasets are not hosted in this site or the notice repository. Code will be released after the paper is published online.
 
 The Clustering Research reading collection is a separate compact module below the code table. Keep its description brief and bilingual, with links to the collection and its repository. Use **SIGKDD 2026** consistently in the CoDiT display labels; retain the full published conference title in citations.
+
+## Datasets
+
+The dataset page follows the compact, source-linked table organization of [Renchi Yang's dataset collection](https://renchi.ac.cn/datasets/) while retaining this site's white theme and bilingual interface. It currently lists 15 independently downloadable archives from LNAHC, AHPP and NCSAC, four upstream text-attributed hypergraph files, and five CoDiT loader entries. Sizes and graph statistics refer to the identified version, not all datasets with the same name. The IMDB 839-hyperedge source is explicitly distinguished from the 2,015-hyperedge version. NCSAC's synthetic attributes are also labeled.
+
+Preserve the source files and record provenance when adding an archive. Link to the original source and method citation. A forthcoming LATCH release remains a notice; the dataset catalog does not publish its private implementation or final preprocessing.
+
+Navigation, row and figure hover states use short transitions. Publication and dataset filters use a brief fade; all motion respects `prefers-reduced-motion`. Avoid decorative backgrounds and continuous animation.
