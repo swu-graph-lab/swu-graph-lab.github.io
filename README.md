@@ -18,7 +18,7 @@ Open http://localhost:8766/. GitHub Pages publishes the repository root on `main
 
 ## Content
 
-- `index.html`: group introduction, compact resource table and chronological publications.
+- `index.html`: group introduction, compact code table, a separate Clustering Research reading module and chronological publications.
 - `datasets/index.html`: dataset section, reserved for future descriptions and download links.
 - `projects/lnahc/index.html`: LNAHC setup and citation.
 - `assets/lwt-components.css`: template citation and table components.
@@ -30,7 +30,7 @@ Open http://localhost:8766/. GitHub Pages publishes the repository root on `main
 
 List papers by year, newest first. Keep all subjects in the same list. Each paper has `data-paper`, `data-year` and a space-separated `data-topics` attribute. Topic buttons use `data-filter`; `all` shows every paper. Empty year headings are hidden when filtering, and an empty category shows a translated message.
 
-For a new paper, add its article to the correct year section. Use `hypergraph`, `graph-learning`, `community-search`, `bipartite` or `heterophily` as appropriate, or add a new matching filter button. Framework images link to their originals. Do not invent a date within a year if it has not been verified.
+For a new paper, add its article to the correct year section. The visible filters are `all`, `hypergraph`, `text-graph`, `bipartite` and `heterophily`, in that order. A paper can match more than one topic: LATCH uses `hypergraph text-graph`. General graph learning and community search papers are retained in the All view without separate filter buttons. Add a new topic button only when it helps browsing. Framework images link to their originals. Do not invent a date within a year if it has not been verified.
 
 ## Languages
 
@@ -46,7 +46,7 @@ The default is Chinese. 中文 / EN switches the interface and keeps the choice 
 ## Member papers
 
 - [NCSAC, IEEE TKDE 38(2), 2026](https://doi.org/10.1109/TKDE.2025.3630626): final issue year is 2026; first public manuscript appeared in 2025. Framework: Figure 1 from the [author manuscript](https://github.com/longlonglin/ncsac/blob/main/NCSAC_TKDE__full_.pdf).
-- [CoDiT, KDD 2026](https://doi.org/10.1145/3770855.3817992): the framework thumbnail is Figure 3 from the published paper, p. 3078. The figure is shown without the paper header, caption or contact details.
+- [CoDiT, SIGKDD 2026](https://doi.org/10.1145/3770855.3817992): the framework thumbnail is Figure 3 from the published paper, p. 3078. The figure is shown without the paper header, caption or contact details.
 
 Organization repositories are forks of the authors' public repositories and preserve source provenance. Framework thumbnails are shown only where the authors' figure is available.
 
@@ -55,3 +55,5 @@ Organization repositories are forks of the authors' public repositories and pres
 ## Forthcoming release
 
 LATCH is listed with its basic publication record and the previously displayed framework thumbnail. Its [public repository](https://github.com/swu-graph-lab/LATCH) contains only a release notice. The paper PDF, implementation, checkpoints and datasets are not hosted in this site or the notice repository. Code will be released after the paper is published online.
+
+The Clustering Research reading collection is a separate compact module below the code table. Keep its description brief and bilingual, with links to the collection and its repository. Use **SIGKDD 2026** consistently in the CoDiT display labels; retain the full published conference title in citations.
