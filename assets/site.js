@@ -13,6 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   const updatePublications = () => {
     if (!filterButtons.length) return;
+    document.querySelector('#publications').dataset.layout = selectedTopic === 'all' ? 'list' : 'grid';
     let count = 0;
     publications.forEach(paper => {
       const topics = paper.dataset.topics.split(/\s+/);

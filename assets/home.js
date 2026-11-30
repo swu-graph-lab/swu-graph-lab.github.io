@@ -2,39 +2,20 @@ document.addEventListener('DOMContentLoaded', () => {
   const root = document.documentElement;
   const body = document.body;
   const hero = document.querySelector('.lab-intro');
-  const control = document.querySelector('#motion-control');
-  const label = document.querySelector('#motion-label');
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  if (!hero || !control || !label) return;
-  let userPaused = false;
-  try { userPaused = localStorage.getItem('swu-motion') === 'paused'; } catch (_) {}
-  const isPaused = () => userPaused || reduced.matches;
+  if (!hero) return;
+  const isPaused = () => reduced.matches;
   const update = () => {
     const paused = isPaused();
-    const english = root.lang === 'en';
     root.dataset.motion = paused ? 'paused' : 'playing';
-    control.setAttribute('aria-pressed', String(!paused));
-    control.disabled = reduced.matches;
-    label.textContent = reduced.matches
-      ? (english ? 'Reduced motion' : '已减少动态效果')
-      : paused ? (english ? 'Play background' : '播放动态背景')
-        : (english ? 'Pause background' : '暂停动态背景');
-    control.setAttribute('aria-label', label.textContent);
     if (paused) {
       hero.style.removeProperty('--field-x');
       hero.style.removeProperty('--field-y');
     }
   };
   root.classList.add('motion-ready');
-  control.hidden = false;
   update();
-  control.addEventListener('click', () => {
-    userPaused = !userPaused;
-    try { localStorage.setItem('swu-motion', userPaused ? 'paused' : 'playing'); } catch (_) {}
-    update();
-  });
   reduced.addEventListener('change', update);
-  document.addEventListener('languagechange', update);
   document.addEventListener('visibilitychange', () => root.classList.toggle('motion-suspended', document.hidden));
   root.classList.toggle('motion-suspended', document.hidden);
 
