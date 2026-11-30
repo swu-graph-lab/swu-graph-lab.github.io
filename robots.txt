@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://swu-graph-lab.github.io/sitemap.xml

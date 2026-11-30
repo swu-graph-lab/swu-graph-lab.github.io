@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SWU Graph Lab · Papers, code & graph learning</title>
+  <meta name="description" content="Explore graph learning and hypergraph clustering research at Southwest University. Find LNAHC, published research, public code, citations and reading resources.">
+  <link rel="canonical" href="https://swu-graph-lab.github.io/">
+  <meta property="og:title" content="SWU Graph Lab"><meta property="og:description" content="Graph learning research, connected to its papers and code."><meta property="og:type" content="website"><meta property="og:url" content="https://swu-graph-lab.github.io/">
+  <meta name="theme-color" content="#182b30"><link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css"><script src="/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><nav class="wrap nav" aria-label="Main navigation">
+  <a class="brand" href="/" aria-label="SWU Graph Lab home"><img src="/assets/logo.svg" alt="">SWU Graph Lab</a>
+  <div class="nav-links"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#about">About</a><a class="nav-follow" href="https://github.com/swu-graph-lab">GitHub ↗</a></div>
+</nav></header>
+<main id="main" class="wrap">
+  <section class="hero" aria-labelledby="hero-title">
+    <div><span class="eyebrow">Southwest University · Graph learning</span><h1 id="hero-title">Structure.<br>Semantics.<br>Discovery.</h1>
+      <p class="intro">We study how graphs and higher-order relationships reveal structure in complex data—from attributed clustering to language-guided graph analysis.</p>
+      <div class="actions"><a class="button" href="#publications">Explore our research <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/orgs/swu-graph-lab/repositories?type=public">Browse public code ↗</a></div>
+      <p class="zh" lang="zh-CN">关注图学习、超图聚类与大模型驱动的图分析，让论文与代码更容易被发现、理解和使用。</p>
+    </div>
+    <figure class="hero-art"><img src="/assets/hypergraph.svg" alt="An illustrative hypergraph with overlapping groups and shared nodes" width="560" height="480"><figcaption><span>RELATIONSHIPS BEYOND PAIRS</span><span>Illustrative hypergraph</span></figcaption></figure>
+  </section>
+  <div class="news-strip"><strong>RESEARCH NOTE</strong><p>LNAHC appears in the ACM Multimedia 2026 programme. <a href="/projects/lnahc/">Read about the method and explore the code ↗</a></p></div>
+  <section class="section" id="research" aria-labelledby="research-title">
+    <div class="section-head"><div><span class="eyebrow">What we work on</span><h2 id="research-title">Learning through relationships.</h2></div><p>Connecting graph structure, node attributes and semantic evidence to understand communities and clusters.</p></div>
+    <div class="research-grid">
+      <article class="research-item"><span class="number">01 /</span><h3>Graph & hypergraph clustering</h3><p>Discovering communities when relationships connect pairs of entities—or whole groups at once.</p></article>
+      <article class="research-item"><span class="number">02 /</span><h3>Attributed representation learning</h3><p>Combining structural neighborhoods and node attributes with objectives that directly support clustering.</p></article>
+      <article class="research-item"><span class="number">03 /</span><h3>Language-guided graph analysis</h3><p>Using textual evidence and language-model feedback to examine the meaning of observed relationships.</p></article>
+    </div>
+  </section>
+  <section class="section" id="publications" aria-labelledby="publications-title">
+    <div class="section-head"><div><span class="eyebrow">Selected publications</span><h2 id="publications-title">The paper. The implementation.</h2></div><p>Publication records, code availability and citations in one place. Accepted work is explicitly marked.</p></div>
+    <div class="filters" id="publication-filters" hidden><label class="sr-only" for="paper-search">Search publications</label><input id="paper-search" type="search" placeholder="Search title, author or topic…" autocomplete="off"><label class="sr-only" for="paper-year">Publication year</label><select id="paper-year"><option value="all">All years</option><option value="2027">2027</option><option value="2026">2026</option></select></div>
+    <p class="result-count" id="result-count" aria-live="polite">2 selected publications</p>
+    <article class="paper" data-year="2027" data-search="latch llm text attributed hypergraph clustering risk-aware hyperedge correction yihan wang longlong lin jin zhao zeli wang kdd 2027 language">
+      <div class="paper-year">2027<small>ACCEPTED</small></div><div><span class="badge accepted">SIGKDD 2027 · Accepted</span><h3>LATCH: LLM-Guided Text-Attributed Hypergraph Clustering via Risk-Aware Hyperedge Correction</h3><p class="authors">Yihan Wang · Longlong Lin · Jin Zhao · Zeli Wang</p><p class="paper-desc">Risk-aware hyperedge diagnosis connects textual evidence with corrections to clustering affinities and propagation structure.</p><div class="paper-links"><a href="https://longlonglin.github.io/publications/#2027">Publication record ↗</a><a href="https://cis.swu.edu.cn/info/1119/6104.htm">University announcement ↗</a><span class="unavailable">Code is not public</span></div></div>
+    </article>
+    <article class="paper" data-year="2026" data-search="lnahc lightweight neural attributed hypergraph clustering multi-hop hncut yihan wang longlong lin jin zhao zeli wang acm multimedia 2026 normalized cut">
+      <div class="paper-year">2026<small>ACM MULTIMEDIA</small></div><div><span class="badge">ACM MM 2026</span><h3>LNAHC: Lightweight Neural Attributed Hypergraph Clustering via Multi-hop Attributed HNCut</h3><p class="authors">Yihan Wang · Longlong Lin · Jin Zhao · Zeli Wang</p><p class="paper-desc">A lightweight neural approach that couples attribute-aware multi-hop relationships with a differentiable clustering objective.</p><div class="paper-links"><a href="/projects/lnahc/">Project ↗</a><a href="https://longlonglin.github.io/publications/#2026">Publication record ↗</a><a href="https://github.com/swu-graph-lab/LNAHC">Code ↗</a><button class="text-button" type="button" data-cite="lnahc" hidden>BibTeX</button><a href="/data/lnahc.bib" download>Download citation</a></div></div>
+    </article>
+    <p id="no-results" class="empty" hidden>No matching publications. Try a different title, topic or year.</p>
+    <p class="sources">Venue and author information: <a href="https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=159">ACM MM 2026 programme</a> · <a href="https://longlonglin.github.io/publications/">Author publication list</a> · <a href="https://cis.swu.edu.cn/info/1119/6104.htm">University announcement</a>.</p>
+  </section>
+  <section class="section" id="projects" aria-labelledby="projects-title">
+    <div class="section-head"><div><span class="eyebrow">Software & resources</span><h2 id="projects-title">Start with something concrete.</h2></div><p>Public implementations and a reading map for following developments across related research areas.</p></div>
+    <div class="projects-grid">
+      <article class="project-card"><div class="project-visual"><img src="/assets/lnahc-framework.png" alt="LNAHC framework connecting attributed random walks with clustering optimization" loading="lazy"></div><div class="card-body"><span class="eyebrow">Research code · Python / PyTorch</span><h3>LNAHC</h3><p>Code and datasets for lightweight neural attributed hypergraph clustering, with a configuration-based training entry point and paper citation.</p><div class="actions"><a class="button" href="/projects/lnahc/">Explore project</a><a class="button secondary" href="https://github.com/swu-graph-lab/LNAHC">View code ↗</a></div></div></article>
+      <article class="project-card"><div class="project-visual" aria-hidden="true"><div class="reading-visual"><div class="reading-line"><span>BIO</span><i></i></div><div class="reading-line"><span>HG</span><i></i></div><div class="reading-line"><span>LLM</span><i></i></div></div></div><div class="card-body"><span class="eyebrow">Reading resource · Searchable catalog</span><h3>Clustering Research Map</h3><p>A curated collection spanning biological clustering, hypergraph clustering and LLM-enhanced clustering. Browse by topic, year and code availability.</p><div class="actions"><a class="button" href="https://swu-graph-lab.github.io/Awesome-Clustering-Research/">Browse papers ↗</a><a class="button secondary" href="https://github.com/swu-graph-lab/Awesome-Clustering-Research">Contribute ↗</a></div></div></article>
+    </div>
+  </section>
+  <section class="section" id="about" aria-labelledby="about-title"><div class="about-grid"><div><span class="eyebrow">About the group</span><h2 id="about-title">SWU Graph Lab</h2><p>A research space at Southwest University for graph learning, clustering and higher-order data analysis. This site brings together selected publications, their implementations and resources for the wider research community.</p><p lang="zh-CN">我们希望以清晰的论文记录、代码入口和引用信息，方便研究者了解相关工作、复现实验并持续关注项目进展。</p></div><div class="about-links"><a class="external" href="https://longlonglin.github.io/">Longlong Lin · Faculty homepage</a><a class="external" href="https://longlonglin.github.io/team/">People & mentorship</a><a class="external" href="https://longlonglin.github.io/publications/">Full publication list</a><a class="external" href="https://github.com/orgs/swu-graph-lab/repositories?type=public">Public repositories</a></div></div></section>
+  <section class="follow-panel" aria-labelledby="follow-title"><div><h2 id="follow-title">Stay connected with the research.</h2><p>Follow the organization on GitHub. Star a project to keep it close, or use Watch → Custom → Releases to receive release notifications.</p></div><a class="button" href="https://github.com/swu-graph-lab">Follow on GitHub ↗</a></section>
+</main>
+<footer class="footer"><div class="wrap"><span>SWU Graph Lab · Southwest University</span><span><a href="https://github.com/swu-graph-lab/swu-graph-lab.github.io">Website source</a> · <a href="https://github.com/swu-graph-lab/swu-graph-lab.github.io/issues">Suggest a correction</a></span></div></footer>
+<dialog class="citation-dialog" id="citation-dialog" aria-labelledby="citation-title"><div class="dialog-head"><h2 id="citation-title">Cite LNAHC</h2><button class="close-button" id="close-citation" type="button" aria-label="Close citation">Close ×</button></div><pre id="citation-text"></pre><button class="button" id="copy-citation" type="button">Copy BibTeX</button><p class="status" id="copy-status" role="status"></p></dialog>
+</body></html>
