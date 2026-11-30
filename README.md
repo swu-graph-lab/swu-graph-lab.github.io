@@ -1,41 +1,46 @@
 # SWU Graph Lab website
 
-Public research homepage: **https://swu-graph-lab.github.io/**
+Public site: https://swu-graph-lab.github.io/
 
-This is a buildless GitHub Pages site. HTML, CSS and a small JavaScript file provide the lab overview, bilingual publication and project pages, and citation copying. No package installation, API key, analytics service or external font is required.
+## Template
 
-## Local preview
+The site uses a static adaptation of [Greene Lab Website Template](https://github.com/greenelab/lab-website-template), v1.4.1 (commit `ecabbbd9d4453a4e9d6ad7994afadbaff2c5227a`). Citation markup, thumbnail layouts and table styles are adapted from its components. Navigation follows its header layout. The white theme, bilingual content and topic filtering are local customizations.
+
+The site serves HTML/CSS/JavaScript directly on GitHub Pages. It does not use the upstream Jekyll build or automated citation pipeline. No package installation, API key, analytics or external font is needed. The upstream BSD-3-Clause notice is retained in `THIRD_PARTY_LICENSES.md`.
+
+## Preview
 
 ```bash
 python -m http.server 8766
 ```
 
-Open `http://localhost:8766/`. GitHub Pages serves the root of the `main` branch.
+Open http://localhost:8766/. GitHub Pages publishes the repository root on `main`.
 
-## Edit content
+## Content
 
-- `index.html`: lab overview and research-area sections. Hypergraphs contains compact code/resource rows followed by papers with linked framework images; Heterophilous graphs is reserved for future work.
-- `projects/lnahc/index.html`: the LNAHC project page.
-- `data/lnahc.bib`: the verified citation displayed and downloaded by the website.
-- `assets/`: styles, accessible interactions, the site icon and the LNAHC framework figure.
+- `index.html`: group introduction, compact resource table and chronological publications.
+- `datasets/index.html`: dataset section, reserved for future descriptions and download links.
+- `projects/lnahc/index.html`: LNAHC setup and citation.
+- `assets/lwt-components.css`: template citation and table components.
+- `assets/style.css`: white academic theme and responsive layout.
+- `assets/site.js`: language selection, publication filtering and citation copying.
+- `data/lnahc.bib`: verified citation.
 
-Before publishing, check publication titles, author order, venue, year and access status against primary sources. Only add a DOI or full-text link after verifying that it belongs to the specific paper. Keep private repositories private; do not publish credentials or link private code as if it were publicly available.
+## Publications and filters
 
-## Publication sources
+List papers by year, newest first. Keep all subjects in the same list. Each paper has `data-paper`, `data-year` and a space-separated `data-topics` attribute. Topic buttons use `data-filter`; `all` shows every paper. Empty year headings are hidden when filtering, and an empty category shows a translated message.
 
-- [ACM MM 2026 official programme, p. 159 / Poster-So-G6](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=159)
-- [Longlong Lin's publication list](https://longlonglin.github.io/publications/)
-- [Southwest University research announcement](https://cis.swu.edu.cn/info/1119/6104.htm)
-- [Original LNAHC code release](https://github.com/wangyihan26/LNAHC)
-
-The original framework figure belongs to the LNAHC authors. Lab identity graphics are original website assets. The research-to-paper-to-code navigation is inspired by academic group pages such as [RUC ALGO Lab](https://github.com/RUC-ALGO); their branding and content have not been copied.
+For a new paper, add its article to the correct year section. Use `hypergraph` or `heterophily` as appropriate, or add a new matching filter button. Framework images link to their originals. Do not invent a date within a year if it has not been verified.
 
 ## Languages
 
-The interface defaults to Chinese. Use the 中文 / EN controls to switch languages; the choice is retained between pages and visits when browser storage is available. Direct links can use `?lang=zh` or `?lang=en`. Paper titles and author names retain their original spelling.
+The default is Chinese. 中文 / EN switches the interface and keeps the choice across pages when browser storage is available. Direct links support `?lang=zh` and `?lang=en`. Maintain the paired `data-zh` and `data-en` text attributes. Paper titles and author names stay in their original spelling. Language changes preserve the active publication filter.
 
-Editable translations are paired in `data-zh` and `data-en` attributes in both HTML pages. Keep both versions in sync. No translation API is used.
+## Sources and publication status
 
-## Research sections
+- [Faculty introduction and research interests](https://longlonglin.github.io/)
+- [Author publication list](https://longlonglin.github.io/publications/)
+- [ACM MM 2026 programme, p. 159 / Poster-So-G6](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=159)
+- [Southwest University announcement](https://cis.swu.edu.cn/info/1119/6104.htm)
 
-Each research area is a section in `index.html`, with code/resources before publications. Add future work inside the relevant area; keep both languages and heading levels consistent. Framework thumbnails link to the original images. LATCH links to its public code-release notice only.
+LATCH links to a public release notice; its code will be released after the paper is published online. Only add verified publication metadata, DOI and full-text links. Do not include private repositories, credentials or machine paths. Framework figures belong to the respective paper authors.

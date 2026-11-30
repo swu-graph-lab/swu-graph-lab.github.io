@@ -1,6 +1,32 @@
 document.addEventListener('DOMContentLoaded', () => {
   const supported = ['zh', 'en'];
   let language = 'zh';
+  let selectedTopic = 'all';
+  const filterButtons = [...document.querySelectorAll('[data-filter]')];
+  const publications = [...document.querySelectorAll('[data-paper]')];
+  const years = [...document.querySelectorAll('.publication-year')];
+  const updatePublications = () => {
+    if (!filterButtons.length) return;
+    let count = 0;
+    publications.forEach(paper => {
+      const topics = paper.dataset.topics.split(/\s+/);
+      paper.hidden = selectedTopic !== 'all' && !topics.includes(selectedTopic);
+      if (!paper.hidden) count++;
+    });
+    years.forEach(year => {
+      year.hidden = !publications.some(paper => paper.dataset.year === year.dataset.year && !paper.hidden);
+    });
+    filterButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === selectedTopic)));
+    document.querySelector('#publication-count').textContent = language === 'zh' ? `${count} 篇论文` : `${count} ${count === 1 ? 'publication' : 'publications'}`;
+    document.querySelector('#publication-empty').hidden = count !== 0;
+  };
+  if (filterButtons.length) {
+    document.querySelector('#publication-toolbar').hidden = false;
+    filterButtons.forEach(button => button.addEventListener('click', () => {
+      selectedTopic = button.dataset.filter;
+      updatePublications();
+    }));
+  }
   const query = new URL(location.href).searchParams.get('lang');
   try {
     const saved = localStorage.getItem('swu-language');
@@ -19,12 +45,13 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelector('#copy-status').textContent = '';
     document.querySelectorAll('a[href]').forEach(link => {
       const target = new URL(link.getAttribute('href'), location.href);
-      if (target.origin === location.origin && (target.pathname === '/' || target.pathname === '/projects/lnahc/')) {
+      if (target.origin === location.origin && ['/', '/projects/lnahc/', '/datasets/'].includes(target.pathname)) {
         target.searchParams.set('lang', next);
         link.setAttribute('href', target.pathname + target.search + target.hash);
       }
     });
     try { localStorage.setItem('swu-language', next); } catch (_) {}
+    updatePublications();
   };
   document.querySelectorAll('[data-language]').forEach(button => {
     button.addEventListener('click', () => {
