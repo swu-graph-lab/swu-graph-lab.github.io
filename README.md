@@ -14,7 +14,7 @@ Open `http://localhost:8766/`. GitHub Pages serves the root of the `main` branch
 
 ## Edit content
 
-- `index.html`: lab overview, research directions, selected publications and public projects.
+- `index.html`: lab overview and research-area sections. Hypergraphs contains compact code/resource rows followed by papers with linked framework images; Heterophilous graphs is reserved for future work.
 - `projects/lnahc/index.html`: the LNAHC project page.
 - `data/lnahc.bib`: the verified citation displayed and downloaded by the website.
 - `assets/`: styles, accessible interactions, the site icon and the LNAHC framework figure.
@@ -35,3 +35,7 @@ The original framework figure belongs to the LNAHC authors. Lab identity graphic
 The interface defaults to Chinese. Use the 中文 / EN controls to switch languages; the choice is retained between pages and visits when browser storage is available. Direct links can use `?lang=zh` or `?lang=en`. Paper titles and author names retain their original spelling.
 
 Editable translations are paired in `data-zh` and `data-en` attributes in both HTML pages. Keep both versions in sync. No translation API is used.
+
+## Research sections
+
+Each research area is a section in `index.html`, with code/resources before publications. Add future work inside the relevant area; keep both languages and heading levels consistent. Framework thumbnails link to the original images. LATCH links to its public code-release notice only.
