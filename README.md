@@ -4,7 +4,7 @@ Public site: https://swu-graph-lab.github.io/
 
 ## Template
 
-The site uses a static adaptation of [Greene Lab Website Template](https://github.com/greenelab/lab-website-template), v1.4.1 (commit `ecabbbd9d4453a4e9d6ad7994afadbaff2c5227a`). Citation markup, thumbnail layouts and table styles are adapted from its components. Navigation follows its header layout. The white theme, bilingual content and topic filtering are local customizations.
+The site started from a static adaptation of [Greene Lab Website Template](https://github.com/greenelab/lab-website-template), v1.4.1 (commit `ecabbbd9d4453a4e9d6ad7994afadbaff2c5227a`). Citation markup and table components retain that provenance. The current homepage takes its image-led sections and varied module scale from [Google Research](https://research.google/), and its restrained layered motion from [Doremi](https://thedoremi.com/). The implementation and decorative vector assets are original; no Google imagery, branding or source code is bundled.
 
 The site serves HTML/CSS/JavaScript directly on GitHub Pages. It does not use the upstream Jekyll build or automated citation pipeline. No package installation, API key, analytics or external font is needed. The upstream BSD-3-Clause notice is retained in `THIRD_PARTY_LICENSES.md`.
 
@@ -18,13 +18,15 @@ Open http://localhost:8766/. GitHub Pages publishes the repository root on `main
 
 ## Content
 
-- `index.html`: group introduction, compact code table, a separate Clustering Research reading module and chronological publications.
+- `index.html`: layered introduction, compact code table, data/reading image cards, chronological publication cards and the Doremi associated project.
 - `datasets/index.html`: bilingual dataset tables with search, topic filters, version notes and downloads.
 - `assets/datasets.css` and `assets/datasets.js`: dataset layout and progressive enhancement; all tables remain available without JavaScript.
 - `data/datasets.json` and `data/SHA256SUMS`: dataset versions, fixed source commits, download modes and archive checksums. Keep these synchronized with [the data repository](https://github.com/swu-graph-lab/datasets).
 - `projects/lnahc/index.html`: LNAHC setup and citation.
 - `assets/lwt-components.css`: template citation and table components.
 - `assets/style.css`: white academic theme and responsive layout.
+- `assets/home.css` and `assets/home.js`: homepage composition, image cards, background motion, viewport pausing and the bilingual motion control.
+- `assets/research-field.svg`, `assets/data-atlas.svg`, `assets/research-reading.svg`: local decorative artwork. The reading collage embeds the existing LNAHC and CoDiT framework figures, not fabricated publication pages.
 - `assets/site.js`: language selection, publication filtering and citation copying.
 - `data/*.bib`: verified citations for LNAHC, NCSAC, AHPP and CoDiT.
 
@@ -58,7 +60,7 @@ Organization repositories are forks of the authors' public repositories and pres
 
 LATCH is listed with its basic publication record and the previously displayed framework thumbnail. Its [public repository](https://github.com/swu-graph-lab/LATCH) contains only a release notice. The paper PDF, implementation, checkpoints and datasets are not hosted in this site or the notice repository. Code will be released after the paper is published online.
 
-The Clustering Research reading collection is a separate compact module below the code table. Keep its description brief and bilingual, with links to the collection and its repository. Use **SIGKDD 2026** consistently in the CoDiT display labels; retain the full published conference title in citations.
+The Clustering Research reading collection is a separate image card below the code table, alongside the dataset entry. Keep its description brief and bilingual, with links to the collection and its repository. Use **SIGKDD 2026** consistently in the CoDiT display labels; retain the full published conference title in citations.
 
 ## Datasets
 
@@ -66,4 +68,6 @@ The dataset page follows the compact, source-linked table organization of [Rench
 
 Preserve the source files and record provenance when adding an archive. Link to the original source and method citation. A forthcoming LATCH release remains a notice; the dataset catalog does not publish its private implementation or final preprocessing.
 
-Navigation, row and figure hover states use short transitions. Publication and dataset filters use a brief fade; all motion respects `prefers-reduced-motion`. Avoid decorative backgrounds and continuous animation.
+Navigation, row and figure hover states use short transitions. Publication and dataset filters use a brief fade. The homepage has slow layered curves, graph points and a Doremi sound motif. Motion uses CSS transforms, pauses offscreen and in hidden tabs, respects `prefers-reduced-motion`, and can be paused by the visitor. No animation is required to access content; all content remains visible without JavaScript. The background and sound motif are decorative illustrations, not measurements or a screenshot of the Doremi product.
+
+Doremi is a project started by the group's undergraduates. The nine-person team and company registration were confirmed by the project representative; its public homepage supplies the listed product functions. The association does not imply that Doremi is operated by the university.
