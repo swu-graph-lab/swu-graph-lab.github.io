@@ -46,8 +46,12 @@ The default is Chinese. 中文 / EN switches the interface and keeps the choice 
 ## Member papers
 
 - [NCSAC, IEEE TKDE 38(2), 2026](https://doi.org/10.1109/TKDE.2025.3630626): final issue year is 2026; first public manuscript appeared in 2025. Framework: Figure 1 from the [author manuscript](https://github.com/longlonglin/ncsac/blob/main/NCSAC_TKDE__full_.pdf).
-- [CoDiT, KDD 2026](https://doi.org/10.1145/3770855.3817992).
+- [CoDiT, KDD 2026](https://doi.org/10.1145/3770855.3817992): the framework thumbnail is Figure 3 from the published paper, p. 3078. The figure is shown without the paper header, caption or contact details.
 
 Organization repositories are forks of the authors' public repositories and preserve source provenance. Framework thumbnails are shown only where the authors' figure is available.
 
 - [AHPP, IEEE TKDE 38(5), 2026](https://doi.org/10.1109/TKDE.2026.3676380): Figure 2 (residue propagation) is reproduced from the [author manuscript](https://github.com/longlonglin/AHPP/blob/main/Full%20Paper.pdf).
+
+## Forthcoming release
+
+LATCH is listed with its basic publication record and the previously displayed framework thumbnail. Its [public repository](https://github.com/swu-graph-lab/LATCH) contains only a release notice. The paper PDF, implementation, checkpoints and datasets are not hosted in this site or the notice repository. Code will be released after the paper is published online.
