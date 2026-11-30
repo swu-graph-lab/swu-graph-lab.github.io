@@ -1,23 +1,41 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const search = document.querySelector('#paper-search');
-  const year = document.querySelector('#paper-year');
-  const papers = [...document.querySelectorAll('.paper[data-search]')];
-  if (search && year) {
-    document.querySelector('#publication-filters').hidden = false;
-    const filter = () => {
-      const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-      let count = 0;
-      papers.forEach(paper => {
-        const match = (year.value === 'all' || paper.dataset.year === year.value) && terms.every(term => paper.dataset.search.includes(term));
-        paper.hidden = !match;
-        if (match) count++;
-      });
-      document.querySelector('#result-count').textContent = `${count} of ${papers.length} selected publications`;
-      document.querySelector('#no-results').hidden = count !== 0;
-    };
-    search.addEventListener('input', filter);
-    year.addEventListener('change', filter);
-  }
+  const supported = ['zh', 'en'];
+  let language = 'zh';
+  const query = new URL(location.href).searchParams.get('lang');
+  try {
+    const saved = localStorage.getItem('swu-language');
+    if (supported.includes(saved)) language = saved;
+  } catch (_) { /* The default language works without browser storage. */ }
+  if (supported.includes(query)) language = query;
+  const translate = next => {
+    language = next;
+    document.documentElement.lang = next === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-zh][data-en]').forEach(element => {
+      element.textContent = element.dataset[next];
+    });
+    document.querySelectorAll('[data-language]').forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.language === next));
+    });
+    document.querySelector('#copy-status').textContent = '';
+    document.querySelectorAll('a[href]').forEach(link => {
+      const target = new URL(link.getAttribute('href'), location.href);
+      if (target.origin === location.origin && (target.pathname === '/' || target.pathname === '/projects/lnahc/')) {
+        target.searchParams.set('lang', next);
+        link.setAttribute('href', target.pathname + target.search + target.hash);
+      }
+    });
+    try { localStorage.setItem('swu-language', next); } catch (_) {}
+  };
+  document.querySelectorAll('[data-language]').forEach(button => {
+    button.addEventListener('click', () => {
+      const next = button.dataset.language;
+      translate(next);
+      const url = new URL(location.href);
+      url.searchParams.set('lang', next);
+      history.replaceState(null, '', url.pathname + url.search + url.hash);
+    });
+  });
+  translate(language);
   const dialog = document.querySelector('#citation-dialog');
   const citation = document.querySelector('#citation-text');
   let bibtex = '';
@@ -35,22 +53,20 @@ document.addEventListener('DOMContentLoaded', () => {
           dialog.showModal();
         });
       });
-    }).catch(() => { /* The downloadable citation link remains available. */ });
+    }).catch(() => { /* The project page retains the citation download link. */ });
     document.querySelector('#close-citation').addEventListener('click', () => dialog.close());
-    dialog.addEventListener('click', event => { if (event.target === dialog && event.clientX !== 0) {
-      const box = dialog.getBoundingClientRect();
-      if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) dialog.close();
-    }});
     document.querySelector('#copy-citation').addEventListener('click', async () => {
       const status = document.querySelector('#copy-status');
       try {
-        if (!navigator.clipboard) throw new Error('Clipboard not available');
         await navigator.clipboard.writeText(bibtex);
-        status.textContent = 'Citation copied.';
+        status.textContent = language === 'zh' ? '已复制引用。' : 'Citation copied.';
       } catch (_) {
-        const range = document.createRange(); range.selectNodeContents(citation);
-        const selection = window.getSelection(); selection.removeAllRanges(); selection.addRange(range);
-        status.textContent = 'Citation selected. Press Ctrl+C or ⌘C to copy.';
+        const range = document.createRange();
+        range.selectNodeContents(citation);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        status.textContent = language === 'zh' ? '已选中引用，请按 Ctrl+C 或 ⌘C 复制。' : 'Citation selected. Press Ctrl+C or ⌘C to copy.';
       }
     });
   }

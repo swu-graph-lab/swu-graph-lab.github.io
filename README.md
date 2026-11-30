@@ -2,7 +2,7 @@
 
 Public research homepage: **https://swu-graph-lab.github.io/**
 
-This is a buildless GitHub Pages site. HTML, CSS and a small JavaScript file provide the lab overview, publication search, project pages and citation copying. No package installation, API key, analytics service or external font is required.
+This is a buildless GitHub Pages site. HTML, CSS and a small JavaScript file provide the lab overview, bilingual publication and project pages, and citation copying. No package installation, API key, analytics service or external font is required.
 
 ## Local preview
 
@@ -17,7 +17,7 @@ Open `http://localhost:8766/`. GitHub Pages serves the root of the `main` branch
 - `index.html`: lab overview, research directions, selected publications and public projects.
 - `projects/lnahc/index.html`: the LNAHC project page.
 - `data/lnahc.bib`: the verified citation displayed and downloaded by the website.
-- `assets/`: styles, accessible interactions, original vector illustrations and the LNAHC framework figure.
+- `assets/`: styles, accessible interactions, the site icon and the LNAHC framework figure.
 
 Before publishing, check publication titles, author order, venue, year and access status against primary sources. Only add a DOI or full-text link after verifying that it belongs to the specific paper. Keep private repositories private; do not publish credentials or link private code as if it were publicly available.
 
@@ -29,3 +29,9 @@ Before publishing, check publication titles, author order, venue, year and acces
 - [Original LNAHC code release](https://github.com/wangyihan26/LNAHC)
 
 The original framework figure belongs to the LNAHC authors. Lab identity graphics are original website assets. The research-to-paper-to-code navigation is inspired by academic group pages such as [RUC ALGO Lab](https://github.com/RUC-ALGO); their branding and content have not been copied.
+
+## Languages
+
+The interface defaults to Chinese. Use the 中文 / EN controls to switch languages; the choice is retained between pages and visits when browser storage is available. Direct links can use `?lang=zh` or `?lang=en`. Paper titles and author names retain their original spelling.
+
+Editable translations are paired in `data-zh` and `data-en` attributes in both HTML pages. Keep both versions in sync. No translation API is used.
