@@ -24,13 +24,13 @@ Open http://localhost:8766/. GitHub Pages publishes the repository root on `main
 - `assets/lwt-components.css`: template citation and table components.
 - `assets/style.css`: white academic theme and responsive layout.
 - `assets/site.js`: language selection, publication filtering and citation copying.
-- `data/lnahc.bib`: verified citation.
+- `data/*.bib`: verified citations for LNAHC, NCSAC, HonorCut and CoDiT.
 
 ## Publications and filters
 
 List papers by year, newest first. Keep all subjects in the same list. Each paper has `data-paper`, `data-year` and a space-separated `data-topics` attribute. Topic buttons use `data-filter`; `all` shows every paper. Empty year headings are hidden when filtering, and an empty category shows a translated message.
 
-For a new paper, add its article to the correct year section. Use `hypergraph` or `heterophily` as appropriate, or add a new matching filter button. Framework images link to their originals. Do not invent a date within a year if it has not been verified.
+For a new paper, add its article to the correct year section. Use `hypergraph`, `graph-learning`, `community-search` or `heterophily` as appropriate, or add a new matching filter button. Framework images link to their originals. Do not invent a date within a year if it has not been verified.
 
 ## Languages
 
@@ -44,3 +44,11 @@ The default is Chinese. 中文 / EN switches the interface and keeps the choice 
 - [Southwest University announcement](https://cis.swu.edu.cn/info/1119/6104.htm)
 
 LATCH links to a public release notice; its code will be released after the paper is published online. Only add verified publication metadata, DOI and full-text links. Do not include private repositories, credentials or machine paths. Framework figures belong to the respective paper authors.
+
+## Member papers
+
+- [NCSAC, IEEE TKDE 38(2), 2026](https://doi.org/10.1109/TKDE.2025.3630626): final issue year is 2026; first public manuscript appeared in 2025. Framework: Figure 1 from the [author manuscript](https://github.com/longlonglin/ncsac/blob/main/NCSAC_TKDE__full_.pdf).
+- [HonorCut, ICDE 2027 accepted](https://icde2027.github.io/accepted-papers.html): linked to the official acceptance record; no DOI or full text is inferred.
+- [CoDiT, KDD 2026](https://doi.org/10.1145/3770855.3817992).
+
+Organization repositories are forks of the authors' public repositories and preserve source provenance. Framework thumbnails are shown only where the authors' figure is available.
