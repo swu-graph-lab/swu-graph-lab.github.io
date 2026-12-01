@@ -2,9 +2,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const supported = ['zh', 'en'];
   let language = 'zh';
   let selectedTopic = 'all';
+  let allExpanded = false;
+  const initialPaperCount = 5;
   const filterButtons = [...document.querySelectorAll('[data-filter]')];
   const publications = [...document.querySelectorAll('[data-paper]')];
   const years = [...document.querySelectorAll('.publication-year')];
+  const moreControl = document.querySelector('#publication-more');
+  const moreButton = document.querySelector('#publication-more-button');
   const motionAllowed = () => !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const animateChange = element => {
     if (element && motionAllowed() && typeof element.animate === 'function') {
@@ -15,25 +19,42 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!filterButtons.length) return;
     document.querySelector('#publications').dataset.layout = selectedTopic === 'all' ? 'list' : 'grid';
     let count = 0;
+    let visibleCount = 0;
     publications.forEach(paper => {
       const topics = paper.dataset.topics.split(/\s+/);
-      paper.hidden = selectedTopic !== 'all' && !topics.includes(selectedTopic);
-      if (!paper.hidden) count++;
+      const matches = selectedTopic === 'all' || topics.includes(selectedTopic);
+      if (matches) count++;
+      paper.hidden = !matches || (selectedTopic === 'all' && !allExpanded && count > initialPaperCount);
+      if (!paper.hidden) visibleCount++;
     });
     years.forEach(year => {
       year.hidden = !publications.some(paper => paper.dataset.year === year.dataset.year && !paper.hidden);
     });
     filterButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === selectedTopic)));
-    document.querySelector('#publication-count').textContent = language === 'zh' ? `${count} 篇论文` : `${count} ${count === 1 ? 'publication' : 'publications'}`;
+    document.querySelector('#publication-count').textContent = visibleCount < count
+      ? (language === 'zh' ? `显示 ${visibleCount} / ${count} 篇论文` : `Showing ${visibleCount} of ${count} publications`)
+      : (language === 'zh' ? `${count} 篇论文` : `${count} ${count === 1 ? 'publication' : 'publications'}`);
     document.querySelector('#publication-empty').hidden = count !== 0;
+    if (moreControl && moreButton) {
+      moreControl.hidden = selectedTopic !== 'all' || count <= initialPaperCount;
+      moreButton.setAttribute('aria-expanded', String(allExpanded));
+      moreButton.textContent = allExpanded
+        ? (language === 'zh' ? '收起' : 'Show less')
+        : (language === 'zh' ? `显示更多（${count - initialPaperCount}）` : `Show more (${count - initialPaperCount})`);
+    }
   };
   if (filterButtons.length) {
     document.querySelector('#publication-toolbar').hidden = false;
     filterButtons.forEach(button => button.addEventListener('click', () => {
       selectedTopic = button.dataset.filter;
+      allExpanded = false;
       updatePublications();
       animateChange(document.querySelector('#publication-results'));
     }));
+    moreButton?.addEventListener('click', () => {
+      allExpanded = !allExpanded;
+      updatePublications();
+    });
   }
   const query = new URL(location.href).searchParams.get('lang');
   try {

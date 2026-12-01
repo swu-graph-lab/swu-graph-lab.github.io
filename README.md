@@ -32,7 +32,7 @@ Open http://localhost:8766/. GitHub Pages publishes the repository root on `main
 
 ## Publications and filters
 
-List papers by year, newest first. Keep all subjects in the same list. Each paper has `data-paper`, `data-year` and a space-separated `data-topics` attribute. Topic buttons use `data-filter`; `all` shows every paper as a compact horizontal row. A topic filter switches to a shared two-column image-card grid across years (one column on narrow screens). The same paper elements are reused in both views. Empty years are hidden, and an empty category shows a translated message.
+List papers by year, newest first. Keep all subjects in the same list. Each paper has `data-paper`, `data-year` and a space-separated `data-topics` attribute. Topic buttons use `data-filter`; `all` shows the first five papers as compact horizontal rows. A bilingual Show more / Show less button expands or collapses the rest; selecting a topic resets the overview to five. A topic filter shows all matching papers in a shared two-column image-card grid across years (one column on narrow screens). The same paper elements are reused in both views. Empty years are hidden, and an empty category shows a translated message. Without JavaScript, all publications remain readable.
 
 For a new paper, add its article to the correct year section. The visible filters are `all`, `hypergraph`, `text-graph`, `bipartite` and `heterophily`, in that order. A paper can match more than one topic: LATCH uses `hypergraph text-graph`. General graph learning and community search papers are retained in the All view without separate filter buttons. Add a new topic button only when it helps browsing. Framework images link to verified publisher pages with paper/download access. LATCH's publisher page is not yet online, so its image temporarily links to the university publication announcement. Do not invent a date within a year if it has not been verified.
 
@@ -59,6 +59,8 @@ Organization repositories are forks of the authors' public repositories and pres
 ## Forthcoming release
 
 LATCH is listed with its basic publication record and the previously displayed framework thumbnail. Its [public repository](https://github.com/swu-graph-lab/LATCH) contains only a release notice. The paper PDF, implementation, checkpoints and datasets are not hosted in this site or the notice repository. Code will be released after the paper is published online.
+
+HonorCut is listed as an ICDE 2027 accepted paper, with title, authors and a link to the [conference acceptance record](https://icde2027.github.io/accepted-papers.html). Its text-only thumbnail is a publication label, not a method diagram. The website does not provide its full text, code or a repository link.
 
 The Clustering Research reading collection is a separate image card below publications and above associated projects, alongside the dataset entry. Keep its description brief and bilingual, with links to the collection and its repository. Use **SIGKDD 2026** consistently in the CoDiT display labels; retain the full published conference title in citations.
 

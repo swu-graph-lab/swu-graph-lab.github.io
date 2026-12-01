@@ -66,6 +66,13 @@
 .visual-home .citation-authors{font-size:12px;line-height:1.8;color:#7b8795;margin:0 0 4px}
 .visual-home .citation-buttons{font-size:12px;gap:8px 19px;margin-top:auto;padding-top:5px}
 .visual-home .citation-buttons .link-button{font-size:12px}
+.visual-home .publication-notice{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-decoration:none;background:#f5f8fb;color:#355c7e}
+.publication-notice strong{font-size:23px;font-weight:550;letter-spacing:-.025em}
+.publication-notice span{font-size:10px;letter-spacing:.1em;color:#7a8da0}
+.publication-more{display:flex;justify-content:center;padding-top:22px}
+.publication-more button{padding:9px 23px;border:1px solid #d3dfea;border-radius:24px;background:#fff;color:var(--primary);font:inherit;font-size:12px;cursor:pointer;transition:background .2s,border-color .2s}
+.publication-more button:hover{background:#f2f7fb;border-color:#aac2d8}
+.publication-more button:focus-visible{outline:2px solid var(--primary);outline-offset:4px}
 
 .associated-projects{position:relative;padding:59px 0 70px;border-top:1px solid #e2eaf2;background:linear-gradient(180deg,#f7f9fc,#fff 94%)}
 .associated-project{display:grid;grid-template-columns:1.2fr 1fr;border:1px solid #d9e4ee;border-radius:12px;overflow:hidden;background:#fff}
@@ -213,6 +220,8 @@
 @media(max-width:480px){
  #publications[data-layout=list] .citation{gap:13px}
  #publications[data-layout=list] .citation-image{width:96px;flex-basis:96px;height:83px;padding:5px}
+ #publications[data-layout=list] .publication-notice strong{font-size:15px}
+ #publications[data-layout=list] .publication-notice span{font-size:8px;letter-spacing:.02em}
  #publications[data-layout=list] .citation-title{font-size:14px;line-height:1.5}
  #publications[data-layout=list] .venue-tag{font-size:10px}
  #publications[data-layout=list] .citation-authors{font-size:10px;line-height:1.6}
