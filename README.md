@@ -60,7 +60,7 @@ Organization repositories are forks of the authors' public repositories and pres
 
 LATCH is listed with its basic publication record and the previously displayed framework thumbnail. Its [public repository](https://github.com/swu-graph-lab/LATCH) contains only a release notice. The paper PDF, implementation, checkpoints and datasets are not hosted in this site or the notice repository. Code will be released after the paper is published online.
 
-HonorCut is listed as an ICDE 2027 accepted paper, with title, authors and a link to the [conference acceptance record](https://icde2027.github.io/accepted-papers.html). Its text-only thumbnail is a publication label, not a method diagram. The website does not provide its full text, code or a repository link.
+HonorCut is listed as an ICDE 2027 accepted paper, with title, authors and a link to the [conference acceptance record](https://icde2027.github.io/accepted-papers.html). Its framework thumbnail is Figure 2, cropped from page 5 of the author-provided full manuscript. The website does not provide its full text, code or a repository link.
 
 The Clustering Research reading collection is a separate image card below publications and above associated projects, alongside the dataset entry. Keep its description brief and bilingual, with links to the collection and its repository. Use **SIGKDD 2026** consistently in the CoDiT display labels; retain the full published conference title in citations.
 
