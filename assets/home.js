@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
       entries.forEach(entry => {
         if (!entry.isIntersecting) return;
         if (!isPaused() && typeof entry.target.animate === 'function') {
-          entry.target.animate([{ opacity: .65, transform: 'translateY(14px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 650, easing: 'cubic-bezier(.2,.7,.2,1)' });
+          entry.target.animate([{ transform: 'translateY(6px)' }, { transform: 'translateY(0)' }], { duration: 320, easing: 'cubic-bezier(.2,.7,.2,1)' });
         }
         revealObserver.unobserve(entry.target);
       });

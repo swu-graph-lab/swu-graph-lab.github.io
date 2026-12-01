@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const motionAllowed = () => !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const animateChange = element => {
     if (element && motionAllowed() && typeof element.animate === 'function') {
-      element.animate([{ opacity: .65, transform: 'translateY(3px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 180, easing: 'ease-out' });
+      element.animate([{ transform: 'translateY(3px)' }, { transform: 'translateY(0)' }], { duration: 180, easing: 'ease-out' });
     }
   };
   const updatePublications = () => {
