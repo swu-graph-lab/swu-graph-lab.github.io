@@ -5,13 +5,13 @@
 .visual-home .header-inner{min-height:78px}
 .visual-home .languages{font-size:.875rem}
 .home-main{overflow:clip}
-.visual-home .lab-intro{position:relative;isolation:isolate;max-width:none;padding:0;overflow:hidden;border-bottom:1px solid #e5edf4;background:#fff}
+.visual-home .lab-intro{position:relative;isolation:isolate;max-width:none;padding:0;overflow:visible;border-bottom:0;background:transparent}
 .hero-inner{position:relative;z-index:2;padding:44px 0 30px;min-height:0}
-.hero-atmosphere{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.hero-atmosphere{position:absolute;inset:0 0 -170px;z-index:0;overflow:hidden;pointer-events:none;mask-image:linear-gradient(180deg,#000 0%,#000 44%,transparent 100%)}
 .ambient-wash{position:absolute;inset:-20%;background:radial-gradient(ellipse at 76% 58%,#dcebf799,transparent 42%),radial-gradient(ellipse at 50% 100%,#edf4f9,transparent 46%);transform-origin:70% 60%}
 .hero-field{position:absolute;inset:0;min-width:1100px;transform:translate3d(var(--field-x,0px),var(--field-y,0px),0);transition:transform 1.6s ease-out}
 .hero-field>svg{width:100%;height:100%;object-fit:cover;display:block}
-.hero-fade{position:absolute;inset:0;background:linear-gradient(90deg,#fff 0%,#ffffffed 28%,#ffffff9c 48%,#ffffff00 71%),linear-gradient(0deg,#ffffffb3,transparent 30%)}
+.hero-fade{position:absolute;inset:0;background:linear-gradient(90deg,#ffffff00 0%,#ffffffec 23%,#ffffffc7 39%,#ffffff00 72%)}
 .visual-home .lab-intro .eyebrow{font-size:.75rem;letter-spacing:.19em;font-weight:600;color:var(--primary);margin:0 0 18px}
 .visual-home .lab-intro h1{font-size:clamp(52px,6vw,76px);line-height:1.08;letter-spacing:-.055em;font-weight:650;max-width:900px}
 .visual-home .lab-intro h1 span{font-weight:400}
@@ -27,7 +27,7 @@
 .visual-home .section-head h2{font-size:31px;font-weight:600;letter-spacing:-.035em;line-height:1.3}
 .visual-home .section-rule{background:linear-gradient(90deg,#becddb,transparent)}
 .visual-home .section-link{font-size:.875rem}
-.visual-home #resources{padding:26px 0 24px}
+.visual-home #resources{position:relative;z-index:1;padding:26px 0 24px}
 .visual-home #resources .table-scroll{border-radius:7px;border-color:var(--home-line)}
 .visual-home .resource-table th,.visual-home .resource-table td{padding:11px 20px}
 .visual-home .resource-table tbody th{font-size:15px;color:#31587e}
@@ -227,14 +227,14 @@
  #publications[data-layout=list] .citation-buttons{font-size:.875rem;gap:5px 12px}
 }
 
-/* Community graphs sit entirely outside the white reading surface. */
+/* One continuous white canvas; background networks also remain visible beside the intro. */
 .visual-home{position:relative;isolation:isolate}
 .page-margins{position:fixed;inset:80px 0 0;z-index:-1;overflow:hidden;pointer-events:none}
-.margin-art{position:absolute;top:0;bottom:0;width:max(0px,calc((100vw - min(1360px,100vw - 96px))/2 - 18px));background:url('/assets/margin-lines.svg') center top / 420px 1160px repeat-y;mask-image:linear-gradient(180deg,transparent,#000 5%,#000 95%,transparent)}
+.margin-art{position:absolute;top:0;bottom:0;width:max(0px,calc((100vw - min(1360px,100vw - 96px))/2 - 14px));background:url('/assets/margin-lines.svg?v=20261202-flow') center -60px / 460px 1560px no-repeat;mask-image:linear-gradient(90deg,transparent,#000 16%,#000 79%,transparent)}
 .margin-left{left:0}
-.margin-right{right:0;background-image:url('/assets/margin-graph-right.svg');background-position:center -190px}
+.margin-right{right:0;background-image:url('/assets/margin-graph-right.svg?v=20261202-flow');background-position:center -230px}
 @media(min-width:1101px){
- .visual-home #resources,.visual-home #publications,.visual-home .resource-discovery{position:relative}
- .visual-home #resources::before,.visual-home #publications::before,.visual-home .resource-discovery::before{content:"";position:absolute;z-index:-1;inset:0 -18px;border-inline:1px solid #e4ecf3;background:#fff}
+ .hero-atmosphere{left:max(0px,calc((100vw - 1360px)/2 - 90px))}
 }
 @media(max-width:1100px){.page-margins{display:none}}
+@media(max-width:760px){.hero-atmosphere{bottom:-90px}}
