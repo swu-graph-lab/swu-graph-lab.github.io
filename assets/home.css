@@ -68,10 +68,11 @@
 .visual-home .citation-authors{font-size:.8125rem;line-height:1.7;color:#4d6072;margin:0 0 4px}
 .visual-home .citation-buttons{font-size:.875rem;gap:7px 18px;margin-top:auto;padding-top:4px}
 .visual-home .citation-buttons .link-button{font-size:inherit}
-.publication-more{display:flex;justify-content:center;padding-top:22px}
-.publication-more button{padding:8px 23px;border:1px solid #b7cbdc;border-radius:24px;background:#fff;color:var(--primary);font:inherit;font-size:.875rem;cursor:pointer;transition:background .2s,border-color .2s}
-.publication-more button:hover{background:#f2f7fb;border-color:#aac2d8}
-.publication-more button:focus-visible{outline:2px solid var(--primary);outline-offset:4px}
+.publication-more,.collection-more{display:flex;justify-content:flex-end;padding-top:5px;min-height:32px}
+.publication-more button,.collection-more button{display:inline-flex;align-items:center;min-height:30px;padding:3px 1px;border:0;border-bottom:1px solid transparent;border-radius:0;background:transparent;color:var(--primary);font:inherit;font-size:.875rem;cursor:pointer;transition:color .2s,border-color .2s}
+.publication-more button:hover,.collection-more button:hover{border-bottom-color:currentColor;color:#143f63}
+.publication-more button:focus-visible,.collection-more button:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+
 
 .associated-projects{position:relative;padding:36px 0 42px;border-top:1px solid var(--home-line);background:linear-gradient(180deg,#f7f9fc,#fff 94%)}
 .associated-project{display:grid;grid-template-columns:1.2fr 1fr;border:1px solid #d9e4ee;border-radius:12px;overflow:hidden;background:#fff}
@@ -226,12 +227,12 @@
  #publications[data-layout=list] .citation-buttons{font-size:.875rem;gap:5px 12px}
 }
 
-/* Geometric outer gutters: keep the central reading surface clear. */
+/* Community graphs sit entirely outside the white reading surface. */
 .visual-home{position:relative;isolation:isolate}
 .page-margins{position:fixed;inset:80px 0 0;z-index:-1;overflow:hidden;pointer-events:none}
-.margin-art{position:absolute;top:0;bottom:0;width:max(0px,calc((100vw - min(1360px,100vw - 96px))/2 - 18px));background:url('/assets/margin-lines.svg') left top / 320px 1100px repeat-y}
+.margin-art{position:absolute;top:0;bottom:0;width:max(0px,calc((100vw - min(1360px,100vw - 96px))/2 - 18px));background:url('/assets/margin-lines.svg') center top / 420px 1160px repeat-y;mask-image:linear-gradient(180deg,transparent,#000 5%,#000 95%,transparent)}
 .margin-left{left:0}
-.margin-right{right:0;transform:scaleX(-1);background-position:left -240px}
+.margin-right{right:0;background-image:url('/assets/margin-graph-right.svg');background-position:center -190px}
 @media(min-width:1101px){
  .visual-home #resources,.visual-home #publications,.visual-home .resource-discovery{position:relative}
  .visual-home #resources::before,.visual-home #publications::before,.visual-home .resource-discovery::before{content:"";position:absolute;z-index:-1;inset:0 -18px;border-inline:1px solid #e4ecf3;background:#fff}

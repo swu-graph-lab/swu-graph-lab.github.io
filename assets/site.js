@@ -9,6 +9,26 @@ document.addEventListener('DOMContentLoaded', () => {
   const years = [...document.querySelectorAll('.publication-year')];
   const moreControl = document.querySelector('#publication-more');
   const moreButton = document.querySelector('#publication-more-button');
+  const resourceRows = [...document.querySelectorAll('#resource-rows > tr')];
+  const resourceMore = document.querySelector('#resource-more');
+  const resourceMoreButton = document.querySelector('#resource-more-button');
+  const initialResourceCount = 6;
+  let resourcesExpanded = false;
+  const updateResources = () => {
+    resourceRows.forEach((row, index) => {
+      row.hidden = !resourcesExpanded && index >= initialResourceCount;
+    });
+    if (!resourceMore || !resourceMoreButton) return;
+    resourceMore.hidden = resourceRows.length <= initialResourceCount;
+    resourceMoreButton.setAttribute('aria-expanded', String(resourcesExpanded));
+    resourceMoreButton.textContent = resourcesExpanded
+      ? (language === 'zh' ? '收起' : 'Show less')
+      : (language === 'zh' ? `显示更多（${resourceRows.length - initialResourceCount}）` : `Show more (${resourceRows.length - initialResourceCount})`);
+  };
+  resourceMoreButton?.addEventListener('click', () => {
+    resourcesExpanded = !resourcesExpanded;
+    updateResources();
+  });
   const motionAllowed = () => !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const animateChange = element => {
     if (element && motionAllowed() && typeof element.animate === 'function') {
@@ -82,6 +102,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     try { localStorage.setItem('swu-language', next); } catch (_) {}
     updatePublications();
+    updateResources();
     document.dispatchEvent(new CustomEvent('languagechange', { detail: { language: next } }));
   };
   document.querySelectorAll('[data-language]').forEach(button => {
