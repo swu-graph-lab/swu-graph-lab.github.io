@@ -5,11 +5,11 @@
 .visual-home .header-inner{min-height:78px}
 .visual-home .languages{font-size:.875rem}
 .home-main{overflow:clip}
-.visual-home .lab-intro{position:relative;isolation:isolate;max-width:none;padding:0;overflow:hidden;border-bottom:0;background:transparent}
-.hero-inner{position:relative;z-index:2;padding:44px 0 30px;min-height:0}
+.visual-home .lab-intro{position:relative;isolation:isolate;max-width:none;padding:0;overflow:hidden;border-bottom:0;background:linear-gradient(180deg,rgb(255 255 255 / 94%) 0%,rgb(255 255 255 / 90%) 70%,rgb(255 255 255 / 70%) 88%,rgb(255 255 255 / 0%) 100%)}
+.hero-inner{position:relative;z-index:2;padding:70px 0 48px;min-height:0}
 .hero-atmosphere{position:absolute;inset:0;width:min(1360px,calc(100% - 96px));margin-inline:auto;z-index:0;overflow:hidden;pointer-events:none;mask-image:linear-gradient(180deg,#000 0%,#000 50%,transparent 100%)}
 .ambient-wash{position:absolute;inset:-20%;background:radial-gradient(ellipse at 76% 58%,#dcebf799,transparent 42%),radial-gradient(ellipse at 50% 100%,#edf4f9,transparent 46%);transform-origin:70% 60%}
-.hero-field{position:absolute;inset:0;min-width:1100px;transform:translate3d(var(--field-x,0px),var(--field-y,0px),0);transition:transform 1.6s ease-out}
+.hero-field{position:absolute;inset:0;opacity:.72;min-width:1100px;transform:translate3d(var(--field-x,0px),var(--field-y,0px),0);transition:transform 1.6s ease-out}
 .hero-field>svg{width:100%;height:100%;object-fit:cover;display:block}
 .hero-fade{position:absolute;inset:0;background:linear-gradient(90deg,#fff 0%,#ffffffed 28%,#ffffff9c 48%,#ffffff00 78%,#fff 100%)}
 .visual-home .lab-intro .eyebrow{font-size:.75rem;letter-spacing:.19em;font-weight:600;color:var(--primary);margin:0 0 18px}
@@ -17,7 +17,7 @@
 .visual-home .lab-intro h1 span{font-weight:400}
 .visual-home .intro-subtitle{font-size:25px;color:#304d67;line-height:1.45;margin:18px 0;max-width:720px;font-weight:500}
 .visual-home .intro-copy{max-width:720px;font-size:1rem;line-height:1.85;color:#34495c;margin:0}
-.visual-home .profile-links{gap:10px 24px;margin-top:18px;font-size:.875rem;font-weight:500;max-width:760px}
+.visual-home .profile-links{gap:10px 24px;margin-top:24px;font-size:.875rem;font-weight:500;max-width:760px}
 .visual-home .profile-links a{padding:3px 0}
 .visual-home .profile-links a+a:before{top:.85em}
 .field-layer,.field-cluster{transform-box:fill-box;transform-origin:center}
@@ -68,10 +68,14 @@
 .visual-home .citation-authors{font-size:.8125rem;line-height:1.7;color:#4d6072;margin:0 0 4px}
 .visual-home .citation-buttons{font-size:.875rem;gap:7px 18px;margin-top:auto;padding-top:4px}
 .visual-home .citation-buttons .link-button{font-size:inherit}
-.publication-more,.collection-more{display:flex;justify-content:flex-end;padding-top:5px;min-height:32px}
-.publication-more button,.collection-more button{display:inline-flex;align-items:center;min-height:30px;padding:3px 1px;border:0;border-bottom:1px solid transparent;border-radius:0;background:transparent;color:var(--primary);font:inherit;font-size:.875rem;cursor:pointer;transition:color .2s,border-color .2s}
-.publication-more button:hover,.collection-more button:hover{border-bottom-color:currentColor;color:#143f63}
-.publication-more button:focus-visible,.collection-more button:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+.publication-more{display:flex;justify-content:center;padding-top:22px}
+.publication-more button{padding:8px 23px;border:1px solid #b7cbdc;border-radius:24px;background:#fff;color:var(--primary);font:inherit;font-size:.875rem;cursor:pointer;transition:background .2s,border-color .2s}
+.publication-more button:hover{background:#f2f7fb;border-color:#aac2d8}
+.publication-more button:focus-visible{outline:2px solid var(--primary);outline-offset:4px}
+.collection-more{display:flex;justify-content:flex-end;padding-top:5px;min-height:32px}
+.collection-more button{display:inline-flex;align-items:center;min-height:30px;padding:3px 1px;border:0;border-bottom:1px solid transparent;border-radius:0;background:transparent;color:var(--primary);font:inherit;font-size:.875rem;cursor:pointer;transition:color .2s,border-color .2s}
+.collection-more button:hover{border-bottom-color:currentColor;color:#143f63}
+.collection-more button:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
 
 
 .associated-projects{position:relative;padding:36px 0 42px;border-top:1px solid var(--home-line);background:linear-gradient(180deg,#f7f9fc,#fff 94%)}
@@ -227,12 +231,12 @@
  #publications[data-layout=list] .citation-buttons{font-size:.875rem;gap:5px 12px}
 }
 
-/* Sparse node-and-edge margins. Their bounds never enter the central content area. */
+/* Wide, offset networks continue beyond the viewport; the center remains clear. */
 .visual-home{position:relative;isolation:isolate}
 .page-margins{position:fixed;inset:80px 0 0;z-index:-1;overflow:hidden;pointer-events:none}
-.margin-art{position:absolute;top:0;bottom:0;width:max(0px,calc((100% - min(1360px,100% - 96px))/2 - 24px));overflow:hidden;background:url('/assets/margin-lines.svg?v=20261202-network') center center / 480px max(1280px,100%) no-repeat;mask-image:linear-gradient(90deg,#000 0%,#000 70%,transparent 100%);opacity:.82}
-.margin-left{left:0}
-.margin-right{right:0;background-image:url('/assets/margin-graph-right.svg?v=20261202-network');background-position:center center;mask-image:linear-gradient(90deg,transparent 0%,#000 30%,#000 100%)}
+.margin-art{position:absolute;top:0;bottom:0;width:max(0px,calc((100% - min(1360px,100% - 96px))/2 - 24px));overflow:hidden;background-repeat:no-repeat;opacity:.84}
+.margin-left{left:0;background-image:url('/assets/margin-lines.svg?v=20261202-asymmetric');background-size:990px 1350px;background-position:right -110px top -75px;mask-image:linear-gradient(90deg,#000 0%,#000 80%,transparent 100%)}
+.margin-right{right:0;background-image:url('/assets/margin-graph-right.svg?v=20261202-asymmetric');background-size:1155px 1575px;background-position:left -100px top -390px;mask-image:linear-gradient(90deg,transparent 0%,#000 20%,#000 100%)}
 @media(max-width:1100px){.page-margins{display:none}}
 @media(max-width:1000px){.hero-atmosphere{width:calc(100% - 64px)}}
 @media(max-width:760px){.hero-atmosphere{width:100%}}
