@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">DUET</title><desc id="desc">Dual-Axis View Differentiation for Deep Graph Clustering. AAAI 2027.</desc>
+<rect width="960" height="540" fill="#f7fafc"/>
+<path d="M72 86H888" stroke="#c9d9e7" stroke-width="2"/>
+<path d="M72 86H180" stroke="#27628e" stroke-width="5"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="72" y="145" font-size="24" letter-spacing="3" fill="#376487">AAAI 2027</text>
+<text x="68" y="269" font-size="92" font-weight="700" fill="#1c3043">DUET</text>
+<text x="72" y="338" font-size="32" fill="#314d63">Dual-Axis View Differentiation</text>
+<text x="72" y="384" font-size="32" fill="#314d63">for Deep Graph Clustering</text>
+<text x="72" y="467" font-size="23" fill="#577086">Jiayi Qu · Longlong Lin</text></g></svg>
